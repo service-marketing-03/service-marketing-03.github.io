@@ -1364,10 +1364,43 @@ footer .wrap{padding-block:2rem;display:grid;gap:.5rem}
 :root[data-contrast="high"] .sc :is(.gr,.gr2,.sc-grid b,.r2chip-c b,.pr-nums b){background:none;-webkit-text-fill-color:#fff;color:#fff}
 :root[data-contrast="high"] .sc :is(p,li>span,.sc-eb){color:#fff!important}
 :root[data-contrast="high"] .sc-grid li{box-shadow:0 0 0 2px #fff}
-.ps-p.dk+.ps-p.dk .ps-in{border-top:0}.ps-p.dk{padding:clamp(60px,7vw,100px) 0}
+.ps-p.lt{padding:clamp(60px,7vw,100px) 0}
 
 @media (min-width:900px){.lu-rail{display:grid;grid-template-columns:repeat(5,1fr);overflow:visible;margin:1.6rem 0 0;padding:4px 0 24px;gap:14px}.lu-rail li{flex:none}.lu-card{height:360px;padding:22px 18px 18px}.lu-card h4{font-size:19px}}
 @media (max-width:520px){.pr-nums b{font-size:24px}.sc-stats b{font-size:26px}}
+
+/* v49: feature scenes */
+.sc-fhead{padding-bottom:0}
+.sc-big{margin:0;font-size:clamp(56px,9vw,120px);font-weight:800;letter-spacing:-.05em;line-height:1}
+.sc-fhead .listen{margin-top:36px}
+.sc-f{padding:clamp(90px,11vw,150px) 0}
+.sc-f .sc-eb{color:#6e9bff}
+.sc-box{margin:clamp(48px,6vw,80px) auto 0;max-width:980px;aspect-ratio:16/9;text-align:left}
+.sc-box .kf-cv{top:0;bottom:0}
+.sc-box .kf-cv .cv-pad{max-width:460px}
+.sc-photo{margin:clamp(48px,6vw,80px) auto 0;max-width:760px;border-radius:28px;overflow:hidden}
+.sc-photo img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover}
+.sc-photo.wide{max-width:1000px}
+.sc-f .sc-stats{grid-template-columns:repeat(2,1fr);max-width:520px}
+@media (max-width:640px){.sc-box{aspect-ratio:auto}.sc-box .kf-cv{position:relative}.sc-photo{border-radius:20px}}
+
+/* v49: value Apple tiles */
+#value{background:#f5f5f7;padding:clamp(100px,12vw,160px) 0}
+#value .wrap{text-align:center}
+#value .chap{color:#6e6e73;font-size:17px;font-weight:600;margin-bottom:10px}
+#value .val-h{font-size:clamp(34px,5.2vw,64px);letter-spacing:-.04em;line-height:1.15;margin:0 auto 28px;max-width:16em}
+#value .val-l{grid-template-columns:repeat(3,1fr);gap:20px;margin-top:clamp(48px,6vw,80px);text-align:left}
+#value .val-r{display:flex;flex-direction:column;background:#fff;border-radius:28px;overflow:hidden;gap:0;align-items:stretch;transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s}
+@media (hover:hover){#value .val-r:hover{transform:scale(1.015);box-shadow:0 30px 60px -30px rgba(0,0,0,.25)}}
+#value .val-r .val-tx{order:0!important;padding:clamp(28px,3vw,40px) clamp(24px,2.6vw,36px) 28px}
+#value .val-k{color:#6e6e73;font-size:14px;margin-bottom:10px}
+#value .val-tx h3{font-size:clamp(22px,2.2vw,28px);line-height:1.25;margin-bottom:12px}
+#value .val-tx p:last-child{font-size:16px;line-height:1.55}
+#value .val-r figure{order:2;margin-top:auto;border-radius:0;aspect-ratio:4/3}
+@media (max-width:900px){#value .val-l{grid-template-columns:1fr;max-width:560px;margin-inline:auto}}
+:root[data-contrast="high"] #value{background:#fff}
+:root[data-contrast="high"] #value .val-r{box-shadow:0 0 0 2px #000}
+@media (max-width:640px){.sc-box{padding:28px 16px}.sc-box .kf-cv{position:relative;inset:auto}.sc-box .kf-cv .cv{position:relative;inset:auto;padding:0}}
 </style>
 
 <div class="vfab" id="vfab" style="right:20px;bottom:96px">
@@ -1385,7 +1418,7 @@ footer .wrap{padding-block:2rem;display:grid;gap:.5rem}
 <body>
 <a class="skip" href="#main">본문 바로가기</a>
 
-<div class="gnav" role="navigation" aria-label="Relief 전체 메뉴"><div class="wrap"><a class="g-logo" href="#top" aria-label="Relief 처음으로">Relief</a><ul class="g-tabs"><li><button type="button" class="g-tab" data-col="intro" aria-expanded="false" aria-controls="gmega">소개</button></li><li><button type="button" class="g-tab" data-col="device" aria-expanded="false" aria-controls="gmega">기기</button></li><li><button type="button" class="g-tab" data-col="org" aria-expanded="false" aria-controls="gmega">기관</button></li><li><button type="button" class="g-tab" data-col="promo" aria-expanded="false" aria-controls="gmega">프로모션</button></li></ul><a class="g-cta" href="#contact">도입 상담</a></div><div class="g-mega" id="gmega" hidden><div class="g-cols"><div class="g-col" data-col="intro"><p class="g-cap">Relief를 알아보고</p><ul><li><a href="#intro">소개 처음으로</a></li><li><a href="#value">고객 가치</a></li><li><a href="#features">핵심 기능</a></li><li><a href="#thin">디자인</a></li><li><a href="#engine">R2 촉각 엔진</a></li><li><a href="#design">자세히 들여다보기</a></li><li><a href="#lineup">라인업 비교</a></li></ul></div><div class="g-col" data-col="device"><p class="g-cap">손끝에 맞는 기기를 고르고</p><ul><li><a href="#p-pad">Relief pad</a></li><li><a href="#p-mini">Relief pad mini</a></li><li><a href="#p-kbd">점자 키보드 커버</a></li><li><a href="#p-folio">폴리오 케이스</a></li><li><a href="#p-aid">청각 보조기기</a></li><li><a href="#p-overlay">촉각 오버레이</a></li><li><a href="#device">전체 제품 보기</a></li></ul></div><div class="g-col" data-col="org"><p class="g-cap">기관 도입을 준비하고</p><ul><li><a href="#orgp">기관 도입</a></li><li><a href="#org-stats">정부·기관 지원</a></li><li><a href="#plans">구입 방식·가격</a></li><li><a href="#faq">자주 묻는 질문</a></li><li><a href="#contact">시연·도입 상담</a></li></ul></div><div class="g-col" data-col="promo"><p class="g-cap">혜택은 놓치지 않게</p><ul><li><a href="#promop">프로모션 처음으로</a></li><li><a href="#afa">ACCESS FOR ALL</a></li><li><a href="#strail">기관 할인</a></li><li><a href="#engrave">점자 이름 각인</a></li><li><a href="#access">홍보물 신청</a></li><li><a href="#contact" data-plan="무료 파일럿·방문 시연">무료 파일럿 신청</a></li></ul></div></div></div></div>
+<div class="gnav" role="navigation" aria-label="Relief 전체 메뉴"><div class="wrap"><a class="g-logo" href="#top" aria-label="Relief 처음으로">Relief</a><ul class="g-tabs"><li><button type="button" class="g-tab" data-col="intro" aria-expanded="false" aria-controls="gmega">소개</button></li><li><button type="button" class="g-tab" data-col="device" aria-expanded="false" aria-controls="gmega">기기</button></li><li><button type="button" class="g-tab" data-col="org" aria-expanded="false" aria-controls="gmega">기관</button></li><li><button type="button" class="g-tab" data-col="promo" aria-expanded="false" aria-controls="gmega">프로모션</button></li></ul><a class="g-cta" href="#contact">도입 상담</a></div><div class="g-mega" id="gmega" hidden><div class="g-cols"><div class="g-col" data-col="intro"><p class="g-cap">Relief를 알아보고</p><ul><li><a href="#intro">소개 처음으로</a></li><li><a href="#value">고객 가치</a></li><li><a href="#features">핵심 기능</a></li><li><a href="#design">자세히 들여다보기</a></li><li><a href="#lineup">라인업 비교</a></li></ul></div><div class="g-col" data-col="device"><p class="g-cap">손끝에 맞는 기기를 고르고</p><ul><li><a href="#p-pad">Relief pad</a></li><li><a href="#p-mini">Relief pad mini</a></li><li><a href="#p-kbd">점자 키보드 커버</a></li><li><a href="#p-folio">폴리오 케이스</a></li><li><a href="#p-aid">청각 보조기기</a></li><li><a href="#p-overlay">촉각 오버레이</a></li><li><a href="#device">전체 제품 보기</a></li></ul></div><div class="g-col" data-col="org"><p class="g-cap">기관 도입을 준비하고</p><ul><li><a href="#orgp">기관 도입</a></li><li><a href="#org-stats">정부·기관 지원</a></li><li><a href="#plans">구입 방식·가격</a></li><li><a href="#faq">자주 묻는 질문</a></li><li><a href="#contact">시연·도입 상담</a></li></ul></div><div class="g-col" data-col="promo"><p class="g-cap">혜택은 놓치지 않게</p><ul><li><a href="#promop">프로모션 처음으로</a></li><li><a href="#afa">ACCESS FOR ALL</a></li><li><a href="#strail">기관 할인</a></li><li><a href="#engrave">점자 이름 각인</a></li><li><a href="#access">홍보물 신청</a></li><li><a href="#contact" data-plan="무료 파일럿·방문 시연">무료 파일럿 신청</a></li></ul></div></div></div></div>
 <header class="bar">
   <div class="wrap">
     <a class="brand" href="#top" aria-label="Relief pad 처음으로">Relief pad</a>
@@ -1441,10 +1474,8 @@ footer .wrap{padding-block:2rem;display:grid;gap:.5rem}
   </div>
 </section>
 
-<section class="sec" id="features" aria-labelledby="feat-title">
-  <div class="wrap">
-    <div class="head"><h2 class="big" id="feat-title">핵심 기능.</h2>
-      <button class="listen" type="button" data-listen="features" aria-pressed="false"><span class="ll">음성으로 듣기</span><span class="ldots" aria-hidden="true"></span><span class="lc" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M5 2.8l8.2 5.2L5 13.2z" fill="currentColor"/></svg></span></button></div>
+<section class="sc sc-fhead" id="features" aria-labelledby="feat-title">
+  <div class="sc-in">
     <div class="gallery" hidden style="display:none" aria-hidden="true">
       <div class="g-viewport">
         <div class="g-track" id="g-track">
@@ -1475,44 +1506,58 @@ footer .wrap{padding-block:2rem;display:grid;gap:.5rem}
         <button class="play" type="button" id="g-play" aria-label="자동 넘김 일시정지"><svg viewBox="0 0 18 18" aria-hidden="true"><rect x="3" y="2" width="4" height="14" rx="1" fill="currentColor"/><rect x="11" y="2" width="4" height="14" rx="1" fill="currentColor"/></svg></button>
       </div>
     </div>
+    <h2 class="sc-big rv2" id="feat-title">핵심 기능.</h2>
+    <p class="sc-lead rv2">보는 대신, 만지는 수업.<br>Relief pad가 하는 다섯 가지.</p>
+    <div class="rv2"><button class="listen" type="button" data-listen="features" aria-pressed="false"><span class="ll">음성으로 듣기</span><span class="ldots" aria-hidden="true"></span><span class="lc" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M5 2.8l8.2 5.2L5 13.2z" fill="currentColor"/></svg></span></button></div>
   </div>
-<div class="kf-wrap"><ul class="kf-rail" id="kfrail" aria-label="Relief 핵심 기능"><li class="kf-card kf-dark" id="kf0" role="group" aria-roledescription="슬라이드" aria-label="1 / 5"><h3 class="kf-h">강의 PDF 속 그래프 한 장을 올리면<br>몇 초 만에 손으로 읽는 촉각 그래픽으로.</h3><div class="kf-cv" aria-hidden="true"><div class="cv"><div class="cv-doc"><span class="cv-tag">PDF</span><b>통계학 3주차.pdf</b><small>그래프 4개 · 12쪽</small><svg viewBox="0 0 160 90"><path d="M8 82H152M8 82V8" stroke="#8e8e93" stroke-width="1.5" fill="none"/><path d="M10 50C40 10 60 12 80 45S125 85 150 30" stroke="#0a84ff" stroke-width="3" fill="none" stroke-linecap="round"/></svg></div><div class="cv-arr"><span>AI 촉각 변환</span><b>9.6분</b></div><img class="cv-pad" src="assets/relief-graph-cut.webp" alt=""></div></div><p class="kf-cap">AI 촉각 변환</p></li><li class="kf-card" id="kf1" role="group" aria-roledescription="슬라이드" aria-label="2 / 5"><h3 class="kf-h">576개의 핀이 오르내리며<br>함수 곡선, 도형, 지도를 그대로.</h3><img class="kf-img" src="assets/relief-graph.jpg" alt="촉각 그래프가 솟아오른 Relief pad 화면." loading="lazy"><p class="kf-cap">576핀 · 32×18 촉각 디스플레이</p></li><li class="kf-card" id="kf2" role="group" aria-roledescription="슬라이드" aria-label="3 / 5"><h3 class="kf-h">텍스트는 점자와 음성으로.<br>손끝이 닿은 값은 바로 읽어 줍니다.</h3><img class="kf-img" src="assets/relief-finger.jpg" alt="손끝으로 Relief pad 화면의 점자를 읽는 모습." loading="lazy"><p class="kf-cap">점자 + 음성 동시 출력</p></li><li class="kf-card" id="kf3" role="group" aria-roledescription="슬라이드" aria-label="4 / 5"><h3 class="kf-h">변환 요청과 기기 대여,<br>학생별 지원 내역을 한 화면에서.</h3><div class="kf-dash" aria-hidden="true"><div class="kfd-bar"><b>R</b>Relief 기관 관리</div><div class="kfd-body"><div class="kfd-st"><div><small>이번 달 변환</small><b>128</b></div><div><small>대여 중</small><b>24대</b></div><div><small>평균 처리</small><b>9.6분</b></div></div><ul class="kfd-ls"><li><span class="c1"></span>통계학 3주차.pdf<em class="ok">완료</em></li><li><span class="c2"></span>Relief pad 대여 · 김○○<em class="run">대여 중</em></li><li><span class="c1"></span>미시경제 6장 그래프<em class="run">변환 중</em></li></ul></div></div><p class="kf-cap">Relief 기관 관리</p></li><li class="kf-card" id="kf4" role="group" aria-roledescription="슬라이드" aria-label="5 / 5"><h3 class="kf-h">기기 공급으로 끝나지 않고<br>담당자와 이용자 교육까지 함께.</h3><img class="kf-img" src="assets/relief-q-fair.jpg" style="object-position:50% 30%" alt="부스에서 담당자와 학생이 함께 Relief pad를 써 보는 모습." loading="lazy"><p class="kf-cap">업데이트 · 유지보수 · 교육</p></li></ul><div class="kf-ctrl"><div class="kf-dots"><button type="button" class="kf-dot" data-i="0" aria-label="1번째 기능 보기"></button><button type="button" class="kf-dot" data-i="1" aria-label="2번째 기능 보기"></button><button type="button" class="kf-dot" data-i="2" aria-label="3번째 기능 보기"></button><button type="button" class="kf-dot" data-i="3" aria-label="4번째 기능 보기"></button><button type="button" class="kf-dot" data-i="4" aria-label="5번째 기능 보기"></button></div><button type="button" class="kf-play" id="kfplay" aria-label="자동 넘김 일시정지"></button></div></div>
 </section>
-
-
-
-<section class="sc sc-thin" id="thin" aria-labelledby="thin-h">
+<section class="sc sc-f " id="f-ai" aria-labelledby="f-ai-h">
   <div class="sc-in">
-    <p class="sc-eb rv2">디자인</p>
-    <h2 class="sc-giant rv2" id="thin-h"><span class="gr">9mm.</span></h2>
-    <p class="sc-lead rv2">가장 얇은 Relief.<br>강의실 가방에 그대로.</p>
-    <figure class="sc-fig rv2"><img src="assets/relief-pad-light-cut.webp" alt="정면에서 본 얇은 Relief pad. 화면 위로 점자 핀이 솟아 있습니다." loading="lazy"></figure>
-    <div class="sc-cols rv2"><p>두께 9mm, 무게 690g. <b>노트북과 점자정보단말기를 따로 챙길 필요가 없습니다.</b> 촉각 디스플레이와 점자, 음성 안내가 한 기기에 담겼습니다.</p><p>576개의 핀을 움직이는 저전력 구동부 덕분에 <b>하루 종일 수업을 들어도</b> 배터리가 버팁니다.</p></div>
-    <ul class="sc-stats rv2"><li><b><span class="cnt" data-to="9">9</span>mm</b><span>두께</span></li><li><b><span class="cnt" data-to="690">690</span>g</b><span>무게</span></li><li><b>최대 <span class="cnt" data-to="12">12</span>시간</b><span>배터리</span></li></ul>
+    <p class="sc-eb rv2">01 · AI 촉각 변환</p>
+    <h2 class="sc-h rv2" id="f-ai-h">그래프 한 장 올리면,<br><span class="gr2">손끝으로 읽는 촉각 그래픽으로.</span></h2>
+    <p class="sc-lead2 rv2">강의 PDF 속 그래프를 올리면 AI가 <b>몇 초 만에</b> 손으로 읽는 촉각 그래픽으로 바꿉니다.</p>
+    <div class="sc-box rv2 pvp-dashbox dk"><div class="kf-cv" aria-hidden="true"><div class="cv"><div class="cv-doc"><span class="cv-tag">PDF</span><b>통계학 3주차.pdf</b><small>그래프 4개 · 12쪽</small><svg viewBox="0 0 160 90"><path d="M8 82H152M8 82V8" stroke="#8e8e93" stroke-width="1.5" fill="none"/><path d="M10 50C40 10 60 12 80 45S125 85 150 30" stroke="#0a84ff" stroke-width="3" fill="none" stroke-linecap="round"/></svg></div><div class="cv-arr"><span>AI 촉각 변환</span><b>9.6분</b></div><img class="cv-pad" src="assets/relief-graph-cut.webp" alt=""></div></div></div>
+    
   </div>
 </section>
-<section class="sc sc-chip" id="engine" aria-labelledby="engine-h">
+<section class="sc sc-f " id="f-pin" aria-labelledby="f-pin-h">
   <div class="sc-in">
-    <div class="r2chip rv2" aria-hidden="true"><div class="r2chip-c"><span class="r2chip-l">Relief</span><b>R2</b></div></div>
-    <h2 class="sc-h rv2" id="engine-h">R2 촉각 엔진.<br><span class="gr2">핀 하나하나가 0.2초 만에.</span></h2>
-    <p class="sc-lead2 rv2">576개의 핀을 동시에 올리고 내리면서, 점자와 음성을 함께 출력합니다. 그래프를 넘겨도 기다림이 없습니다.</p>
-    <ul class="sc-grid rv2">
-      <li><b><span class="cnt" data-to="576">576</span></b><span>개의 촉각 핀<br>32×18 디스플레이</span></li>
-      <li><b><span class="cnt" data-to="0.2" data-dec="1">0.2</span>초</b><span>핀 반응 속도</span></li>
-      <li><b><span class="cnt" data-to="40">40</span>칸</b><span>6점 점자 셀</span></li>
-      <li><b><span class="cnt" data-to="3">3</span>단계</b><span>핀 높이 조절</span></li>
-    </ul>
+    <p class="sc-eb rv2">02 · 576핀 촉각 디스플레이</p>
+    <h2 class="sc-h rv2" id="f-pin-h">576개의 핀이 오르내리며,<br><span class="gr2">함수 곡선, 도형, 지도를 그대로.</span></h2>
+    <p class="sc-lead2 rv2">32×18로 놓인 576개의 핀이 화면 위로 솟아올라, <b>눈으로 보던 그래프를 손으로 따라가게</b> 합니다.</p>
+    <figure class="sc-photo rv2"><img src="assets/relief-graph.jpg" alt="촉각 그래프가 솟아오른 Relief pad 화면." loading="lazy"></figure>
+    <ul class="sc-stats rv2"><li><b><span class="cnt" data-to="576">576</span></b><span>촉각 핀</span></li><li><b>32×18</b><span>핀 배열</span></li></ul>
   </div>
 </section>
-<section class="sc sc-touch" id="touch" aria-labelledby="touch-h">
-  <figure class="sc-bleed rv2"><img src="assets/relief-finger.jpg" alt="손가락 끝으로 Relief pad 화면 위 솟아오른 점자 핀을 읽고 있습니다." loading="lazy"></figure>
+<section class="sc sc-f " id="f-voice" aria-labelledby="f-voice-h">
   <div class="sc-in">
-    <h2 class="sc-h rv2" id="touch-h">보는 대신, 만집니다.<br><span class="gr2">AI가 그래프를 9.6분 만에 촉각으로.</span></h2>
-    <p class="sc-lead2 rv2">강의 PDF 속 그래프와 도표를 올리면 AI가 손으로 읽는 촉각 자료로 바꿉니다. <b>이제 누구의 도움 없이, 혼자 공부합니다.</b></p>
+    <p class="sc-eb rv2">03 · 점자 + 음성</p>
+    <h2 class="sc-h rv2" id="f-voice-h">텍스트는 점자와 음성으로.<br><span class="gr2">손끝이 닿은 값은 바로 읽어 줍니다.</span></h2>
+    <p class="sc-lead2 rv2">글은 점자로 읽고, 그래프의 값은 손끝이 닿는 순간 <b>음성으로 바로</b> 들려줍니다.</p>
+    <figure class="sc-photo wide rv2"><img src="assets/relief-finger.jpg" alt="손끝으로 Relief pad 화면의 점자를 읽는 모습." loading="lazy"></figure>
+    
+  </div>
+</section>
+<section class="sc sc-f " id="f-org" aria-labelledby="f-org-h">
+  <div class="sc-in">
+    <p class="sc-eb rv2">04 · Relief 기관 관리</p>
+    <h2 class="sc-h rv2" id="f-org-h">변환 요청과 기기 대여,<br><span class="gr2">학생별 지원 내역을 한 화면에서.</span></h2>
+    <p class="sc-lead2 rv2">기관 담당자는 변환 요청, 기기 대여·반납, 학생별 지원 내역을 <b>한 화면에서 확인</b>합니다.</p>
+    <div class="sc-box rv2 pvp-dashbox dk"><div class="kf-dash" aria-hidden="true"><div class="kfd-bar"><b>R</b>Relief 기관 관리</div><div class="kfd-body"><div class="kfd-st"><div><small>이번 달 변환</small><b>128</b></div><div><small>대여 중</small><b>24대</b></div><div><small>평균 처리</small><b>9.6분</b></div></div><ul class="kfd-ls"><li><span class="c1"></span>통계학 3주차.pdf<em class="ok">완료</em></li><li><span class="c2"></span>Relief pad 대여 · 김○○<em class="run">대여 중</em></li><li><span class="c1"></span>미시경제 6장 그래프<em class="run">변환 중</em></li></ul></div></div></div>
+    
+  </div>
+</section>
+<section class="sc sc-f " id="f-edu" aria-labelledby="f-edu-h">
+  <div class="sc-in">
+    <p class="sc-eb rv2">05 · 업데이트 · 유지보수 · 교육</p>
+    <h2 class="sc-h rv2" id="f-edu-h">기기 공급으로 끝나지 않고,<br><span class="gr2">담당자와 이용자 교육까지 함께.</span></h2>
+    <p class="sc-lead2 rv2">도입 후에도 <b>업데이트와 유지보수</b>를 이어 가고, 담당자와 학생 교육까지 함께합니다.</p>
+    <figure class="sc-photo rv2"><img src="assets/relief-q-fair.jpg" style="object-position:50% 30%" alt="부스에서 담당자와 학생이 함께 Relief pad를 써 보는 모습." loading="lazy"></figure>
+    
   </div>
 </section>
 
-<section class="sec slim" id="design" aria-labelledby="design-title" style="padding-top:2rem">
+<section class="sec slim" id="design" aria-labelledby="design-title" style="padding-top:0">
   <div class="wrap">
     <h2 class="sr-only" id="design-title">얇고 가벼운 설계</h2>
     <div class="closer" aria-labelledby="closer-h">
@@ -1692,17 +1737,17 @@ footer .wrap{padding-block:2rem;display:grid;gap:.5rem}
       <li><b>₩<span class="cnt" data-to="0">0</span></b><span>무료 파일럿<br>먼저 써 보고 결정</span></li>
       <li><b>최대 <span class="cnt" data-to="95">95</span>%</b><span>정보통신보조기기<br>보급사업 정부 지원</span></li>
     </ul>
-    <button class="listen" type="button" data-listen="%s" aria-pressed="false"><span class="ll">음성으로 듣기</span><span class="ldots" aria-hidden="true"></span><span class="lc" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M5 2.8l8.2 5.2L5 13.2z" fill="currentColor"/></svg></span></button>
+    <button class="listen" type="button" data-listen="sales" aria-pressed="false"><span class="ll">음성으로 듣기</span><span class="ldots" aria-hidden="true"></span><span class="lc" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M5 2.8l8.2 5.2L5 13.2z" fill="currentColor"/></svg></span></button>
     <p class="pr-down rv2" aria-hidden="true">아래로 내려 6가지 혜택 보기<br><span>⌄</span></p>
   </div>
 </section>
 <div class="ps" aria-label="신학기 프로모션">
-<article class="ps-p dk"><div class="ps-in"><div class="ps-tx"><p class="ps-eb">01 · 대표 프로모션</p><h4 class="ps-h">ACCESS FOR ALL.</h4><p class="ps-sub">하나의 구매로,<br>더 넓어지는 접근성.</p><p class="ps-txt">촉각 태블릿을 사면 <b>청각 보조기기를 함께</b> 드립니다. 한 기관 안의 더 다양한 학생을 위한 신학기 캠페인입니다.</p><a class="ps-pill" href="#p-aid">청각 보조기기 살펴보기<span class="ci" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M8 2v12M2 8h12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></span></a></div><figure class="ps-fig"><div class="ps-duo"><img class="ps-a" src="assets/relief-pad-float-cut.webp" alt="Relief pad." loading="lazy"><img class="ps-b ps-aid" src="assets/relief-aid-cut.webp" alt="함께 드리는 청각 보조기기." loading="lazy"></div></figure></div></article>
-<article class="ps-p dk"><div class="ps-in"><div class="ps-tx"><p class="ps-eb">02 · NEW · 신학기 프로모션</p><h4 class="ps-h">케이스·파우치를 함께.</h4><p class="ps-sub">새 학기 가방에<br>그대로 넣어 가세요.</p><p class="ps-txt">신학기에 Relief pad를 사면 <b>케이스와 파우치</b>를 드립니다.</p><a class="ps-pill" href="#p-folio">폴리오 케이스 살펴보기<span class="ci" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M8 2v12M2 8h12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></span></a></div><figure class="ps-fig"><img class="ps-cut" src="assets/relief-pad-hero-cut.webp" alt="Relief pad." loading="lazy"></figure></div></article>
-<article class="ps-p dk ph"><div class="ps-in"><div class="ps-tx"><p class="ps-eb">03 · 4월 20일 장애인의 날</p><h4 class="ps-h">캠퍼스 체험 부스.</h4><p class="ps-sub">직접 만져 보면<br>바로 압니다.</p><p class="ps-txt">4월 장애인의 날 주간, 캠퍼스 부스에서 <b>무료로</b> 만져 보세요.</p><a class="ps-pill" href="#contact" data-plan="무료 파일럿·방문 시연">체험 부스 문의하기<span class="ci" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M8 2v12M2 8h12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></span></a></div><figure class="ps-fig"><img class="ps-photo" src="assets/relief-q-booth.jpg" alt="캠퍼스 천막 부스에 놓인 Relief pad를 웃으며 체험하는 학생." loading="lazy"></figure></div></article>
-<article class="ps-p dk"><div class="ps-in"><div class="ps-tx"><p class="ps-eb">04 · 공공기관 대여</p><h4 class="ps-h">빌려 쓰고, QR로 할인.</h4><p class="ps-sub">도서관에서 써 보고,<br>내 기기로.</p><p class="ps-txt">도서관·복지관 대여 기기에 <b>할인 QR</b>을 붙여 드립니다.</p><a class="ps-pill" href="#contact" data-plan="공공기관 도입">공공기관 대여 문의하기<span class="ci" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M8 2v12M2 8h12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></span></a></div><figure class="ps-fig"><div class="ps-duo"><img class="ps-a" src="assets/relief-qr-cut.webp" alt="Relief pad." loading="lazy"><img class="ps-b ps-qr" src="assets/relief-qrstand-cut.webp" alt="할인 QR 스탠드." loading="lazy"></div></figure></div></article>
-<article class="ps-p dk ph"><div class="ps-in"><div class="ps-tx"><p class="ps-eb">05 · 3월·9월 신학기</p><h4 class="ps-h">동아리 박람회·<br>취업 페스티벌.</h4><p class="ps-sub">행사장에서<br>먼저 만나요.</p><p class="ps-txt">신학기 행사장에서 <b>직접 만져 보는</b> 체험 부스를 엽니다.</p><a class="ps-pill" href="#contact" data-plan="무료 파일럿·방문 시연">박람회 체험 문의하기<span class="ci" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M8 2v12M2 8h12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></span></a></div><figure class="ps-fig"><img class="ps-photo" src="assets/relief-q-fair.jpg" alt="박람회 부스에서 두 학생이 웃으며 Relief pad를 체험합니다." loading="lazy"></figure></div></article>
-<article class="ps-p dk"><div class="ps-in"><div class="ps-tx"><p class="ps-eb">06 · 핵심 혜택</p><h4 class="ps-h">무료 파일럿.</h4><p class="ps-sub">먼저 써 보고<br>결정하세요.</p><p class="ps-txt">실제 강의자료로 일정 기간 사용해 봅니다. <b>체험은 ₩0.</b></p><a class="ps-pill" href="#contact" data-plan="무료 파일럿·방문 시연">무료 파일럿 신청하기<span class="ci" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M8 2v12M2 8h12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></span></a></div><figure class="ps-fig"><img class="ps-cut" src="assets/relief-graph-cut.webp" alt="촉각 그래프를 띄운 Relief pad." loading="lazy"></figure></div></article>
+<article class="ps-p lt"><div class="ps-in"><div class="ps-tx"><p class="ps-eb">01 · 대표 프로모션</p><h4 class="ps-h">ACCESS FOR ALL.</h4><p class="ps-sub">하나의 구매로,<br>더 넓어지는 접근성.</p><p class="ps-txt">촉각 태블릿을 사면 <b>청각 보조기기를 함께</b> 드립니다. 한 기관 안의 더 다양한 학생을 위한 신학기 캠페인입니다.</p><a class="ps-pill" href="#p-aid">청각 보조기기 살펴보기<span class="ci" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M8 2v12M2 8h12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></span></a></div><figure class="ps-fig"><div class="ps-duo"><img class="ps-a" src="assets/relief-pad-float-cut.webp" alt="Relief pad." loading="lazy"><img class="ps-b ps-aid" src="assets/relief-aid-cut.webp" alt="함께 드리는 청각 보조기기." loading="lazy"></div></figure></div></article>
+<article class="ps-p lt"><div class="ps-in"><div class="ps-tx"><p class="ps-eb">02 · NEW · 신학기 프로모션</p><h4 class="ps-h">케이스·파우치를 함께.</h4><p class="ps-sub">새 학기 가방에<br>그대로 넣어 가세요.</p><p class="ps-txt">신학기에 Relief pad를 사면 <b>케이스와 파우치</b>를 드립니다.</p><a class="ps-pill" href="#p-folio">폴리오 케이스 살펴보기<span class="ci" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M8 2v12M2 8h12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></span></a></div><figure class="ps-fig"><img class="ps-cut" src="assets/relief-pad-hero-cut.webp" alt="Relief pad." loading="lazy"></figure></div></article>
+<article class="ps-p lt ph"><div class="ps-in"><div class="ps-tx"><p class="ps-eb">03 · 4월 20일 장애인의 날</p><h4 class="ps-h">캠퍼스 체험 부스.</h4><p class="ps-sub">직접 만져 보면<br>바로 압니다.</p><p class="ps-txt">4월 장애인의 날 주간, 캠퍼스 부스에서 <b>무료로</b> 만져 보세요.</p><a class="ps-pill" href="#contact" data-plan="무료 파일럿·방문 시연">체험 부스 문의하기<span class="ci" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M8 2v12M2 8h12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></span></a></div><figure class="ps-fig"><img class="ps-photo" src="assets/relief-q-booth.jpg" alt="캠퍼스 천막 부스에 놓인 Relief pad를 웃으며 체험하는 학생." loading="lazy"></figure></div></article>
+<article class="ps-p lt"><div class="ps-in"><div class="ps-tx"><p class="ps-eb">04 · 공공기관 대여</p><h4 class="ps-h">빌려 쓰고, QR로 할인.</h4><p class="ps-sub">도서관에서 써 보고,<br>내 기기로.</p><p class="ps-txt">도서관·복지관 대여 기기에 <b>할인 QR</b>을 붙여 드립니다.</p><a class="ps-pill" href="#contact" data-plan="공공기관 도입">공공기관 대여 문의하기<span class="ci" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M8 2v12M2 8h12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></span></a></div><figure class="ps-fig"><div class="ps-duo"><img class="ps-a" src="assets/relief-qr-cut.webp" alt="Relief pad." loading="lazy"><img class="ps-b ps-qr" src="assets/relief-qrstand-cut.webp" alt="할인 QR 스탠드." loading="lazy"></div></figure></div></article>
+<article class="ps-p lt ph"><div class="ps-in"><div class="ps-tx"><p class="ps-eb">05 · 3월·9월 신학기</p><h4 class="ps-h">동아리 박람회·<br>취업 페스티벌.</h4><p class="ps-sub">행사장에서<br>먼저 만나요.</p><p class="ps-txt">신학기 행사장에서 <b>직접 만져 보는</b> 체험 부스를 엽니다.</p><a class="ps-pill" href="#contact" data-plan="무료 파일럿·방문 시연">박람회 체험 문의하기<span class="ci" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M8 2v12M2 8h12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></span></a></div><figure class="ps-fig"><img class="ps-photo" src="assets/relief-q-fair.jpg" alt="박람회 부스에서 두 학생이 웃으며 Relief pad를 체험합니다." loading="lazy"></figure></div></article>
+<article class="ps-p lt"><div class="ps-in"><div class="ps-tx"><p class="ps-eb">06 · 핵심 혜택</p><h4 class="ps-h">무료 파일럿.</h4><p class="ps-sub">먼저 써 보고<br>결정하세요.</p><p class="ps-txt">실제 강의자료로 일정 기간 사용해 봅니다. <b>체험은 ₩0.</b></p><a class="ps-pill" href="#contact" data-plan="무료 파일럿·방문 시연">무료 파일럿 신청하기<span class="ci" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M8 2v12M2 8h12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></span></a></div><figure class="ps-fig"><img class="ps-cut" src="assets/relief-graph-cut.webp" alt="촉각 그래프를 띄운 Relief pad." loading="lazy"></figure></div></article>
 </div>
 
 <section class="sec sales" id="sales" aria-labelledby="sales-title">
@@ -1834,7 +1879,7 @@ footer .wrap{padding-block:2rem;display:grid;gap:.5rem}
   patterns.none=function(){return false};
   document.querySelectorAll(".pad-grid").forEach(function(g){var f=patterns[g.dataset.pattern];for(var i=0;i<COLS*ROWS;i++){var d=document.createElement("span");d.className="pin"+(f(i%COLS,Math.floor(i/COLS))?" up":"");g.appendChild(d)}});
   var bc=document.getElementById("braille-cells"),cells=[[1,0,1,1,0,0],[1,1,0,0,1,0],[1,0,0,1,1,1],[0,1,1,0,1,0]];
-  cells.forEach(function(cell,i){var r=document.createElementNS(ns,"rect");r.setAttribute("x",40+i*80);r.setAttribute("y",70);r.setAttribute("width",64);r.setAttribute("height",160);r.setAttribute("rx",16);r.setAttribute("fill","var(--surface)");bc.appendChild(r);
+  if(bc)cells.forEach(function(cell,i){var r=document.createElementNS(ns,"rect");r.setAttribute("x",40+i*80);r.setAttribute("y",70);r.setAttribute("width",64);r.setAttribute("height",160);r.setAttribute("rx",16);r.setAttribute("fill","var(--surface)");bc.appendChild(r);
     cell.forEach(function(on,j){var c=document.createElementNS(ns,"circle");c.setAttribute("cx",40+i*80+(j<3?20:44));c.setAttribute("cy",100+(j%3)*50);c.setAttribute("r",on?12:5);c.setAttribute("fill",on?"var(--ink)":"var(--line)");bc.appendChild(c)})});
 
   var won=function(n){return "₩"+n.toLocaleString("ko-KR")};
@@ -1937,20 +1982,30 @@ footer .wrap{padding-block:2rem;display:grid;gap:.5rem}
   var synth=window.speechSynthesis,speakStatus=document.getElementById("speech-status"),current=null,hideT=null;
   var SCRIPT="Relief pad. 그래프도, 도표도, 이미지도. 이제 손끝으로 혼자 공부합니다. Relief는 촉각 태블릿과 콘텐츠 변환·관리 서비스입니다. 강의 자료 속 그래프와 도표를 AI가 촉각 그래픽으로 바꾸고, 576개의 핀이 그 모양을 손끝에 그려 냅니다. 글자와 자료 내용은 점자와 음성으로 함께 안내합니다. 대학교 장애학생지원센터를 시작으로 특수학교와 공공기관까지, 기관이 도입하고 시각장애 학생이 직접 씁니다. 무료 파일럿과 방문 시연으로 먼저 써 보시고, 대표 프로모션 액세스 포 올로 촉각 태블릿 구매 시 청각 보조기기를 함께 드립니다. 도입 문의는 페이지 아래쪽 신청 양식을 이용해 주세요.";
   function say(msg){speakStatus.textContent=msg;speakStatus.hidden=false;clearTimeout(hideT);hideT=setTimeout(function(){speakStatus.hidden=true},4000)}
-  function textOf(id){var sec=document.getElementById(id),out=[];sec.querySelectorAll("h2,h3,.sub,.bw-pr,.bway li,.gov-row div,.rcard p,.slide p,.sblock p,.tiers li,.srow .copy,.stat,.ccard p,.acc-card p,.plan p,.plan li,.val-tx p,.bway li,.bw-pr").forEach(function(el){if(!el.closest("[aria-hidden='true']")||el.closest(".slide"))out.push(el.textContent.trim())});return out.join(". ").replace(/\.\./g,".")}
+  var GROUP={features:"#features,.sc-f",sales:"#promo-top,.ps-p,#sales"};function textOf(id){var out=[];var secs=GROUP[id]?document.querySelectorAll(GROUP[id]):[document.getElementById(id)];secs.forEach(function(sec){if(!sec)return;sec.querySelectorAll("h2,h3,h4,.sc-lead,.sc-lead2,.ps-sub,.ps-txt,.pr-nums li,.org-sub,.st-sub,.afa-p,.lu-t,.pq-p,.sub,.bw-pr,.bway li,.gov-row div,.rcard p,.slide p,.sblock p,.tiers li,.srow .copy,.stat,.ccard p,.acc-card p,.plan p,.plan li,.val-tx p,.bway li,.bw-pr").forEach(function(el){if(el.closest(".gallery"))return;if(!el.closest("[aria-hidden='true']")||el.closest(".slide"))out.push(el.innerHTML.replace(/<br\s*\/?>/gi," ").replace(/<[^>]+>/g," ").replace(/&amp;/g,"&").replace(/\s+/g," ").trim())})});return out.join(". ").replace(/\.\./g,".")}
   var PLAY='<svg viewBox="0 0 16 16"><path d="M5 2.8l8.2 5.2L5 13.2z" fill="currentColor"/></svg>',PAUSE='<svg viewBox="0 0 16 16"><rect x="3.5" y="3" width="3" height="10" rx="1" fill="currentColor"/><rect x="9.5" y="3" width="3" height="10" rx="1" fill="currentColor"/></svg>';
   function reset(){document.querySelectorAll(".listen").forEach(function(b){b.setAttribute("aria-pressed","false");b.querySelector(".lc").innerHTML=PLAY;b.querySelector(".ldots").innerHTML=""});current=null}
-  function chunks(t){var parts=t.split(/(?<=[.!?。])\s+/).filter(function(x){return x.trim()}),n=Math.min(6,parts.length),out=[];for(var i=0;i<n;i++)out.push(parts.slice(Math.floor(i*parts.length/n),Math.floor((i+1)*parts.length/n)).join(" "));return out}
+  function chunks(t){var sents=t.replace(/\s+/g," ").split(/(?<=[.!?。])\s+/).filter(function(x){return x.trim()}),out=[],cur="";
+    sents.forEach(function(x){if(x.length>140){x.split(/(?<=[,，])\s*/).forEach(function(y){if((cur+" "+y).length>140&&cur){out.push(cur);cur=y}else cur=cur?cur+" "+y:y})}else if((cur+" "+x).length>140&&cur){out.push(cur);cur=x}else cur=cur?cur+" "+x:x});if(cur)out.push(cur);return out}
+  var keepT=null;
+  function pickVoice(){var vs=[];try{vs=synth.getVoices()}catch(x){}var ko=vs.filter(function(v){return /^ko/i.test(v.lang)});return ko.filter(function(v){return v.localService})[0]||ko[0]||null}
+  if(synth&&synth.addEventListener)try{synth.addEventListener("voiceschanged",function(){})}catch(x){}
   function speakIn(b,key,text){
     if(!synth||!window.SpeechSynthesisUtterance){say("이 브라우저에서는 음성 듣기를 지원하지 않습니다. 화면낭독기를 이용해 주세요.");return}
-    if(current===key){synth.cancel();reset();say("음성 재생을 멈췄습니다.");return}
-    synth.cancel();reset();
-    var list=chunks(text),dots=b.querySelector(".ldots"),v=synth.getVoices().filter(function(v){return /^ko/i.test(v.lang)})[0];
-    dots.innerHTML=list.map(function(){return "<i></i>"}).join("");
+    if(current===key){synth.cancel();clearInterval(keepT);reset();say("음성 재생을 멈췄습니다.");return}
+    if(!text||!text.trim()){say("읽을 내용이 없습니다.");return}
+    var wasBusy=synth.speaking||synth.pending;synth.cancel();clearInterval(keepT);reset();
+    var list=chunks(text),dots=b.querySelector(".ldots"),nd=Math.min(6,list.length),v=pickVoice();
+    dots.innerHTML=new Array(nd+1).join("<i></i>");
     current=key;b.setAttribute("aria-pressed","true");b.querySelector(".lc").innerHTML=PAUSE;
-    list.forEach(function(t,i){var u=new SpeechSynthesisUtterance(t);u.lang="ko-KR";if(v)u.voice=v;
-      u.onstart=function(){if(current!==key)return;var ds=dots.children;for(var j=0;j<ds.length;j++){ds[j].className=j<i?"done":j===i?"on":"";}ds[i].style.setProperty("--dur",Math.max(1.5,t.length*.11)+"s")};
-      u.onend=function(){if(current===key&&i===list.length-1)reset()};u.onerror=function(){if(current===key)reset()};synth.speak(u)});
+    function go(){if(current!==key)return;try{synth.resume()}catch(x){}
+      list.forEach(function(t,i){var u=new SpeechSynthesisUtterance(t);u.lang="ko-KR";if(v)u.voice=v;u.rate=1;
+        u.onstart=function(){if(current!==key)return;var di=Math.floor(i*nd/list.length),ds=dots.children;for(var j=0;j<ds.length;j++){ds[j].className=j<di?"done":j===di?"on":"";}if(ds[di])ds[di].style.setProperty("--dur",Math.max(1.5,t.length*.11)+"s")};
+        u.onend=function(){if(current===key&&i===list.length-1){clearInterval(keepT);reset()}};
+        u.onerror=function(e){if(e&&(e.error==="interrupted"||e.error==="canceled"))return;if(current===key){clearInterval(keepT);reset();say("음성을 재생하지 못했습니다. 기기 소리와 음성 설정을 확인해 주세요.")}};
+        synth.speak(u)});
+      keepT=setInterval(function(){if(!synth.speaking){clearInterval(keepT);return}if(!synth.paused){try{synth.pause();synth.resume()}catch(x){}}},9000)}
+    if(wasBusy)setTimeout(go,150);else go();
     say("음성으로 읽는 중입니다. 같은 버튼을 다시 누르면 멈춥니다.");
   }
   document.addEventListener("click",function(e){var b=e.target.closest(".listen");if(!b)return;var key=b.dataset.listen;speakIn(b,key,key==="script"?SCRIPT:key.indexOf("pv-")===0?pvText():textOf(key))});
@@ -2220,7 +2275,7 @@ footer .wrap{padding-block:2rem;display:grid;gap:.5rem}
     function inView(){var secs=document.querySelectorAll("main section, #pv section, section"),c=innerHeight/2,best=null;secs.forEach(function(s){if(s.offsetParent===null)return;var r=s.getBoundingClientRect();if(r.top<=c&&r.bottom>=c)best=s});return best}
     function click(sel){var el=document.querySelector(sel);if(el)el.click()}
     m.addEventListener("click",function(e){var it=e.target.closest("button");if(!it)return;var v=it.dataset.v;
-      if(v==="here"){var s=inView(),l=s&&s.querySelector(".listen");if(!l)l=document.querySelector('.listen[data-listen="script"]');var h=s&&s.querySelector("h1,h2,h3");now.textContent=(h?h.textContent.trim():"소개")+" 듣는 중";l.click()}
+      if(v==="here"){var s=inView(),l=s&&s.querySelector(".listen");if(!l&&s&&s.closest(".sc-f"))l=document.querySelector('.listen[data-listen="features"]');if(!l&&s&&s.closest(".ps-p,.ps"))l=document.querySelector('.listen[data-listen="sales"]');if(!l)l=document.querySelector('.listen[data-listen="script"]');var h=s&&s.querySelector("h1,h2,h3");now.textContent=(h?h.textContent.trim():"소개")+" 듣는 중";l.click()}
       else if(v==="intro"){now.textContent="Relief 소개 듣는 중";click('.listen[data-listen="script"]')}
       else if(v==="stop"){try{speechSynthesis.cancel()}catch(x){}f.classList.remove("speaking");document.querySelectorAll('.listen[aria-pressed="true"]').forEach(function(l){l.click()})}
       else if(v==="size"){click("#t-size");it.setAttribute("aria-pressed",document.getElementById("t-size").getAttribute("aria-pressed"));return}

@@ -26,7 +26,8 @@
 | v20 | [/versions/v20/](https://service-marketing-03.github.io/versions/v20/) | 음성으로 듣기 버튼 섹션마다 다시 표시, 새 캠퍼스 사진 6장, 프로모션 카드를 애플 교육 카드 비율(4:5, 사진 60%)로, 스토어 5대·대여·개인 타일을 실사 사진으로 |
 | v21 | [/versions/v21/](https://service-marketing-03.github.io/versions/v21/) | 스토어 타일 6장 모두 흰 카드+아래 사진, 주황 라벨 제거, 프로모션 1·2번째 카드 이전 사진으로, 핵심 기능 3번째 사진 교체 |
 | v22 | [/versions/v22/](https://service-marketing-03.github.io/versions/v22/) | 스토어(기관 할인) 카드 6장을 이전 모양(색 배경·기기 컷·×5·달력·앱 배지)으로 되돌리고 주황 라벨만 제거 |
-| v48 (현재) | [/versions/v48/](https://service-marketing-03.github.io/versions/v48/) | 상단 '큰 글씨·고대비' 버튼이 큰 동그라미로 보이던 문제 수정 |
+| v49 (현재) | [/versions/v49/](https://service-marketing-03.github.io/versions/v49/) | 소개: 핵심 기능 5개를 큰 장면으로, 고객 가치 애플식 카드 / 음성 듣기 고침 / 프로모션 혜택 연한 회색 |
+| v48 | [/versions/v48/](https://service-marketing-03.github.io/versions/v48/) | 상단 '큰 글씨·고대비' 버튼이 큰 동그라미로 보이던 문제 수정 |
 | v47 | [/versions/v47/](https://service-marketing-03.github.io/versions/v47/) | 발표용: 소개에 9mm·R2 촉각 엔진·손끝 장면 추가, 프로모션 첫 화면 ACCESS FOR ALL 히어로, 혜택 6장 검정 통일, 제품 카드 5개 한 줄 |
 | v46 | [/versions/v46/](https://service-marketing-03.github.io/versions/v46/) | 소개: 히어로·고객 가치·기능·자세히 들여다보기·라인업 비교 / 신학기 프로모션을 한 장씩 내려보는 큰 화면으로 |
 | v45 | [/versions/v45/](https://service-marketing-03.github.io/versions/v45/) | '자세히 들여다보기'를 기기 페이지로, 점자 이름 각인을 프로모션 페이지로 이동 |
