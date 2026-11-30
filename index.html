@@ -1330,10 +1330,10 @@ footer .wrap{padding-block:2rem;display:grid;gap:.5rem}
 .sc-stats b{font-size:clamp(30px,4vw,52px);font-weight:700;letter-spacing:-.03em}.sc-stats li>span{font-size:14px;color:#86868b}
 .sc-h{margin:0;font-size:clamp(36px,5.4vw,72px);font-weight:700;letter-spacing:-.04em;line-height:1.1}
 .sc-lead2{margin:28px auto 0;max-width:34em;font-size:clamp(17px,1.6vw,21px);line-height:1.6;color:#86868b;font-weight:600}.sc-lead2 b{color:#f5f5f7}
-.chip{width:clamp(180px,22vw,260px);aspect-ratio:1;margin:0 auto clamp(48px,6vw,72px);border-radius:22%;padding:3px;background:conic-gradient(from 210deg,#3b82ff,#b39dff,#5ee1ff,#3b82ff);box-shadow:0 0 90px rgba(80,130,255,.45)}
-.chip-c{width:100%;height:100%;border-radius:21%;background:radial-gradient(120% 120% at 30% 20%,#2a2d36,#0b0c10 70%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
-.chip-c b{font-size:clamp(64px,8vw,96px);font-weight:800;letter-spacing:-.04em;line-height:1;background:linear-gradient(140deg,#fff,#8fb4ff);-webkit-background-clip:text;background-clip:text;color:transparent}
-.chip-l{font-size:clamp(14px,1.4vw,18px);font-weight:700;color:#c9cbd3}
+.r2chip{width:clamp(180px,22vw,260px);aspect-ratio:1;margin:0 auto clamp(48px,6vw,72px);border-radius:22%;padding:3px;background:conic-gradient(from 210deg,#3b82ff,#b39dff,#5ee1ff,#3b82ff);box-shadow:0 0 90px rgba(80,130,255,.45)}
+.r2chip-c{width:100%;height:100%;border-radius:21%;background:radial-gradient(120% 120% at 30% 20%,#2a2d36,#0b0c10 70%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
+.r2chip-c b{font-size:clamp(64px,8vw,96px);font-weight:800;letter-spacing:-.04em;line-height:1;background:linear-gradient(140deg,#fff,#8fb4ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.r2chip-l{font-size:clamp(14px,1.4vw,18px);font-weight:700;color:#c9cbd3}
 .sc-grid{list-style:none;padding:0;margin:clamp(56px,7vw,96px) auto 0;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 .sc-grid li{background:#111114;border-radius:24px;padding:32px 16px;display:flex;flex-direction:column;gap:10px}
 .sc-grid b{font-size:clamp(34px,4.2vw,56px);font-weight:800;letter-spacing:-.04em;background:linear-gradient(140deg,#fff,#9dbcff);-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -1361,7 +1361,7 @@ footer .wrap{padding-block:2rem;display:grid;gap:.5rem}
 #promop .ps{margin-top:0}
 @media (max-width:760px){.sc-cols{grid-template-columns:1fr}.sc-grid{grid-template-columns:1fr 1fr;gap:10px}.sc-grid li{padding:24px 10px}.sc-stats li>span,.pr-nums li>span{font-size:12px}.sc-bleed img{aspect-ratio:4/3}.pr-nums li{padding:0 6px}}
 :root[data-contrast="high"] .sc,:root[data-contrast="high"] .pr-hero{background:#000;color:#fff}
-:root[data-contrast="high"] .sc :is(.gr,.gr2,.sc-grid b,.chip-c b,.pr-nums b){background:none;-webkit-text-fill-color:#fff;color:#fff}
+:root[data-contrast="high"] .sc :is(.gr,.gr2,.sc-grid b,.r2chip-c b,.pr-nums b){background:none;-webkit-text-fill-color:#fff;color:#fff}
 :root[data-contrast="high"] .sc :is(p,li>span,.sc-eb){color:#fff!important}
 :root[data-contrast="high"] .sc-grid li{box-shadow:0 0 0 2px #fff}
 .ps-p.dk+.ps-p.dk .ps-in{border-top:0}.ps-p.dk{padding:clamp(60px,7vw,100px) 0}
@@ -1493,7 +1493,7 @@ footer .wrap{padding-block:2rem;display:grid;gap:.5rem}
 </section>
 <section class="sc sc-chip" id="engine" aria-labelledby="engine-h">
   <div class="sc-in">
-    <div class="chip rv2" aria-hidden="true"><div class="chip-c"><span class="chip-l">Relief</span><b>R2</b></div></div>
+    <div class="r2chip rv2" aria-hidden="true"><div class="r2chip-c"><span class="r2chip-l">Relief</span><b>R2</b></div></div>
     <h2 class="sc-h rv2" id="engine-h">R2 촉각 엔진.<br><span class="gr2">핀 하나하나가 0.2초 만에.</span></h2>
     <p class="sc-lead2 rv2">576개의 핀을 동시에 올리고 내리면서, 점자와 음성을 함께 출력합니다. 그래프를 넘겨도 기다림이 없습니다.</p>
     <ul class="sc-grid rv2">
