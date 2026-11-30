@@ -26,7 +26,8 @@
 | v20 | [/versions/v20/](https://service-marketing-03.github.io/versions/v20/) | 음성으로 듣기 버튼 섹션마다 다시 표시, 새 캠퍼스 사진 6장, 프로모션 카드를 애플 교육 카드 비율(4:5, 사진 60%)로, 스토어 5대·대여·개인 타일을 실사 사진으로 |
 | v21 | [/versions/v21/](https://service-marketing-03.github.io/versions/v21/) | 스토어 타일 6장 모두 흰 카드+아래 사진, 주황 라벨 제거, 프로모션 1·2번째 카드 이전 사진으로, 핵심 기능 3번째 사진 교체 |
 | v22 | [/versions/v22/](https://service-marketing-03.github.io/versions/v22/) | 스토어(기관 할인) 카드 6장을 이전 모양(색 배경·기기 컷·×5·달력·앱 배지)으로 되돌리고 주황 라벨만 제거 |
-| v60 (현재) | [/versions/v60/](https://service-marketing-03.github.io/versions/v60/) | 핵심 기능 01 AI 촉각 변환 장면을 손 사진으로 교체 |
+| v61 (현재) | [/versions/v61/](https://service-marketing-03.github.io/versions/v61/) | 전체 배경 회색 통일(경계선 제거) |
+| v60 | [/versions/v60/](https://service-marketing-03.github.io/versions/v60/) | 핵심 기능 01 AI 촉각 변환 장면을 손 사진으로 교체 |
 | v59 | [/versions/v59/](https://service-marketing-03.github.io/versions/v59/) | 보다 자세히 들여다보기 자동 슬라이드 + 일시정지 버튼 |
 | v58 | [/versions/v58/](https://service-marketing-03.github.io/versions/v58/) | 기술·프로모션 사이 여백 축소, 사진 위 선 제거 |
 | v57 | [/versions/v57/](https://service-marketing-03.github.io/versions/v57/) | 기술 타일을 실사 사진으로 교체 |
