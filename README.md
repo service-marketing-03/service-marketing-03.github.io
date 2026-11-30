@@ -26,7 +26,8 @@
 | v20 | [/versions/v20/](https://service-marketing-03.github.io/versions/v20/) | 음성으로 듣기 버튼 섹션마다 다시 표시, 새 캠퍼스 사진 6장, 프로모션 카드를 애플 교육 카드 비율(4:5, 사진 60%)로, 스토어 5대·대여·개인 타일을 실사 사진으로 |
 | v21 | [/versions/v21/](https://service-marketing-03.github.io/versions/v21/) | 스토어 타일 6장 모두 흰 카드+아래 사진, 주황 라벨 제거, 프로모션 1·2번째 카드 이전 사진으로, 핵심 기능 3번째 사진 교체 |
 | v22 | [/versions/v22/](https://service-marketing-03.github.io/versions/v22/) | 스토어(기관 할인) 카드 6장을 이전 모양(색 배경·기기 컷·×5·달력·앱 배지)으로 되돌리고 주황 라벨만 제거 |
-| v44 (현재) | [/versions/v44/](https://service-marketing-03.github.io/versions/v44/) | 고대비 모드를 밝은 고대비 디자인으로 재정리(입력칸·카드 테두리 선명하게) |
+| v45 (현재) | [/versions/v45/](https://service-marketing-03.github.io/versions/v45/) | '자세히 들여다보기'를 기기 페이지로, 점자 이름 각인을 프로모션 페이지로 이동 |
+| v44 | [/versions/v44/](https://service-marketing-03.github.io/versions/v44/) | 고대비 모드를 밝은 고대비 디자인으로 재정리(입력칸·카드 테두리 선명하게) |
 | v43 | [/versions/v43/](https://service-marketing-03.github.io/versions/v43/) | 청각 보조기기 밝은 배경 사진 선명하게 |
 | v42 | [/versions/v42/](https://service-marketing-03.github.io/versions/v42/) | 화질 낮은 스탠드 컷 이미지를 선명한 이미지로 교체 |
 | v41 | [/versions/v41/](https://service-marketing-03.github.io/versions/v41/) | 메뉴 탭(소개·기기·기관·프로모션)을 누르면 해당 페이지로 바로 이동 |
