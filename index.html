@@ -1573,6 +1573,14 @@ footer .wrap{padding-block:2rem;display:grid;gap:.5rem}
 .t-b .tc-fig:before,.t-c .tc-fig:before{content:"";position:absolute;inset:0 0 auto;height:70px;z-index:1;background:linear-gradient(#000,transparent)}
 .t-a .tc-fig:before,.t-d .tc-fig:before{content:"";position:absolute;inset:0 0 auto;height:50px;z-index:1;background:linear-gradient(#fff,transparent)}
 @media (max-width:860px){.tc-fig,.t-a .tc-fig,.t-b .tc-fig,.t-c .tc-fig,.t-d .tc-fig{min-height:0;aspect-ratio:4/3;flex:none}}
+
+/* v58: tighter gap, no line on photos */
+#intro .tech{padding-bottom:clamp(40px,5vw,64px)}
+#intro .ptease{padding-top:clamp(40px,5vw,72px)}
+.t-a .tc-fig:before,.t-b .tc-fig:before,.t-c .tc-fig:before,.t-d .tc-fig:before{display:none}
+.tc-fig{-webkit-mask-image:linear-gradient(transparent,#000 64px);mask-image:linear-gradient(transparent,#000 64px);isolation:isolate}
+.tc-fig img{backface-visibility:hidden;will-change:transform;inset:-2px;width:calc(100% + 4px);height:calc(100% + 4px)}
+.tc{-webkit-mask-image:-webkit-radial-gradient(white,black)}
 </style>
 
 <div class="vfab" id="vfab" style="right:20px;bottom:96px">
