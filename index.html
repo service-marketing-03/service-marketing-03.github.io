@@ -1587,6 +1587,22 @@ footer .wrap{padding-block:2rem;display:grid;gap:.5rem}
 
 /* v60: one gray everywhere */
 :root:not([data-contrast="high"]) body,:root:not([data-contrast="high"]) #sales,:root:not([data-contrast="high"]) #access,:root:not([data-contrast="high"]) #org,:root:not([data-contrast="high"]) #contact{background-color:#f5f5f7!important}
+
+/* v62: bigger promo product cards */
+.lu{max-width:none!important;padding:0!important}
+.lu-head{max-width:1168px;margin:0 auto;padding:0 16px}
+.lu-head h3{font-size:clamp(32px,4.4vw,56px)!important;letter-spacing:-.04em!important;line-height:1.1}
+.lu-head p{font-size:clamp(17px,1.6vw,21px)!important;margin-top:.7rem!important}
+.lu-rail,#lurail{display:flex!important;overflow-x:auto!important;gap:22px!important;margin:2.4rem 0 0!important;padding:6px max(16px,calc((100vw - 1168px)/2)) 36px!important;scroll-padding-inline:max(16px,calc((100vw - 1168px)/2));scroll-snap-type:x mandatory}
+.lu-rail li{flex:0 0 min(400px,82vw)!important}
+.lu-card{height:min(580px,120vw)!important;padding:34px 32px 30px!important;border-radius:30px!important}
+.lu-eb{font-size:14px!important}
+.lu-card h4{font-size:clamp(26px,2.4vw,32px)!important;margin-top:.5rem!important;letter-spacing:-.03em!important}
+.lu-t{font-size:17px!important;margin-top:.5rem!important}
+.lu-img img{max-height:280px!important;max-width:100%!important}
+.lu-duo img{max-width:86%!important}
+.lu-more{font-size:17px!important}
+.lu-ctrl{max-width:1168px;margin:0 auto;padding:0 16px;justify-content:flex-end}
 </style>
 
 <div class="vfab" id="vfab" style="right:20px;bottom:96px">
@@ -1940,7 +1956,7 @@ footer .wrap{padding-block:2rem;display:grid;gap:.5rem}
 
   <div class="lu" aria-labelledby="lu-title">
     <div class="lu-head"><h3 id="lu-title">프로모션 제품, 자세히 보기.</h3><p>신학기 프로모션에 담긴 제품을 하나씩 살펴보세요.</p></div>
-    <ul class="lu-rail"><li><a class="lu-card" href="#p-pad"><p class="lu-eb">케이스·파우치 증정</p><h4>Relief pad</h4><p class="lu-t">손끝으로 읽는 모든 수업.</p><span class="lu-img"><img src="assets/relief-graph-cut.webp" alt="" loading="lazy"></span><span class="lu-more">자세히 보기 ›</span></a></li><li><a class="lu-card" href="#p-mini"><p class="lu-eb">가볍게</p><h4>Relief pad mini</h4><p class="lu-t">작아도, 수업 자료는 그대로.</p><span class="lu-img"><img src="assets/relief-pad-gold-cut.webp" alt="" loading="lazy"></span><span class="lu-more">자세히 보기 ›</span></a></li><li><a class="lu-card" href="#p-folio"><p class="lu-eb">신학기 증정</p><h4>폴리오 케이스·파우치</h4><p class="lu-t">들고 다니는 동안 안전하게.</p><span class="lu-img"><img src="assets/relief-pad-hero-cut.webp" alt="" loading="lazy"></span><span class="lu-more">자세히 보기 ›</span></a></li><li><a class="lu-card" href="#p-kbd"><p class="lu-eb">NEW</p><h4>점자 키보드 커버</h4><p class="lu-t">또각또각, 점자 입력.</p><span class="lu-img"><img src="assets/relief-kbd-cut.webp" alt="" loading="lazy"></span><span class="lu-more">자세히 보기 ›</span></a></li><li><a class="lu-card" href="#p-aid"><p class="lu-eb">ACCESS FOR ALL 증정</p><h4>청각 보조기기</h4><p class="lu-t">촉각 태블릿을 사면, 함께.</p><span class="lu-img lu-duo"><img src="assets/relief-pad-float-cut.webp" alt="" loading="lazy"><img class="lu-ear" src="assets/relief-aid-cut.webp" alt="" loading="lazy"></span><span class="lu-more">자세히 보기 ›</span></a></li></ul>
+    <ul class="lu-rail" id="lurail"><li><a class="lu-card" href="#p-pad"><p class="lu-eb">케이스·파우치 증정</p><h4>Relief pad</h4><p class="lu-t">손끝으로 읽는 모든 수업.</p><span class="lu-img"><img src="assets/relief-graph-cut.webp" alt="" loading="lazy"></span><span class="lu-more">자세히 보기 ›</span></a></li><li><a class="lu-card" href="#p-mini"><p class="lu-eb">가볍게</p><h4>Relief pad mini</h4><p class="lu-t">작아도, 수업 자료는 그대로.</p><span class="lu-img"><img src="assets/relief-pad-gold-cut.webp" alt="" loading="lazy"></span><span class="lu-more">자세히 보기 ›</span></a></li><li><a class="lu-card" href="#p-folio"><p class="lu-eb">신학기 증정</p><h4>폴리오 케이스·파우치</h4><p class="lu-t">들고 다니는 동안 안전하게.</p><span class="lu-img"><img src="assets/relief-pad-hero-cut.webp" alt="" loading="lazy"></span><span class="lu-more">자세히 보기 ›</span></a></li><li><a class="lu-card" href="#p-kbd"><p class="lu-eb">NEW</p><h4>점자 키보드 커버</h4><p class="lu-t">또각또각, 점자 입력.</p><span class="lu-img"><img src="assets/relief-kbd-cut.webp" alt="" loading="lazy"></span><span class="lu-more">자세히 보기 ›</span></a></li><li><a class="lu-card" href="#p-aid"><p class="lu-eb">ACCESS FOR ALL 증정</p><h4>청각 보조기기</h4><p class="lu-t">촉각 태블릿을 사면, 함께.</p><span class="lu-img lu-duo"><img src="assets/relief-pad-float-cut.webp" alt="" loading="lazy"><img class="lu-ear" src="assets/relief-aid-cut.webp" alt="" loading="lazy"></span><span class="lu-more">자세히 보기 ›</span></a></li></ul><div class="rail-ctrl lu-ctrl"><button class="round" type="button" data-rail="lurail" data-dir="-1" aria-label="이전 제품">‹</button><button class="round" type="button" data-rail="lurail" data-dir="1" aria-label="다음 제품">›</button></div>
   </div>
   <div class="afa-row" id="afa">
     <figure class="afa-fig"><img class="afa-ph" src="assets/relief-q-aid.jpg" loading="lazy" alt="보청기를 낀 학생이 캠퍼스에서 Relief pad의 점자를 읽습니다.">
