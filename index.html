@@ -1401,6 +1401,68 @@ footer .wrap{padding-block:2rem;display:grid;gap:.5rem}
 :root[data-contrast="high"] #value{background:#fff}
 :root[data-contrast="high"] #value .val-r{box-shadow:0 0 0 2px #000}
 @media (max-width:640px){.sc-box{padding:28px 16px}.sc-box .kf-cv{position:relative;inset:auto}.sc-box .kf-cv .cv{position:relative;inset:auto;padding:0}}
+
+/* v50: intro all light gray + Apple shadows + interactions */
+#intro{--ig:#f5f5f7}
+#intro>section,#intro .sc,#intro .closer,#intro .lineup,#intro #value{background:var(--ig)!important;color:#1d1d1f}
+#intro .hero{background:var(--ig);color:#1d1d1f}
+#intro .hero .wordmark{color:#1d1d1f}
+#intro .hero .lede{color:#1d1d1f}
+#intro .hero .price{color:#6e6e73}
+#intro .hero .ctas .btn.ghost{color:#0066cc}
+#intro .hero .listen{background:#fff;color:#1d1d1f;border:0;box-shadow:0 6px 20px rgba(0,0,0,.08)}
+#intro .hero-photo{width:min(820px,92vw)}
+#intro .hero-photo img{-webkit-mask-image:none;mask-image:none;filter:drop-shadow(0 50px 50px rgba(0,0,0,.22)) drop-shadow(0 10px 14px rgba(0,0,0,.08))}
+#intro .sc .gr2{background:linear-gradient(90deg,#0071e3,#7a5cff);-webkit-background-clip:text;background-clip:text;color:transparent}
+#intro .sc-f .sc-eb{color:#0071e3}
+#intro .sc-lead,#intro .sc-big,#intro .sc-h{color:#1d1d1f}
+#intro .sc-lead2{color:#6e6e73}#intro .sc-lead2 b{color:#1d1d1f}
+#intro .sc-stats li{border-color:#d2d2d7}#intro .sc-stats li>span{color:#6e6e73}
+#intro .sc-stats b{color:#1d1d1f}
+#intro .sc-photo{box-shadow:0 40px 80px -30px rgba(0,0,0,.35),0 8px 24px rgba(0,0,0,.06)}
+#intro .sc-photo img{transition:transform 1.4s cubic-bezier(.2,.8,.2,1)}
+@media (hover:hover){#intro .sc-photo:hover img{transform:scale(1.04)}}
+#intro .sc-photo.rv2{transform:translateY(70px) scale(.92)}#intro .sc-photo.rv2.in{transform:none}
+#intro .sc-box{box-shadow:0 40px 80px -30px rgba(0,0,0,.45),0 8px 24px rgba(0,0,0,.08)}
+#intro .sc-box.rv2{transform:translateY(70px) scale(.94)}#intro .sc-box.rv2.in{transform:none}
+#intro .sc-fhead .listen{background:#fff;color:#1d1d1f;border:0;box-shadow:0 6px 20px rgba(0,0,0,.08)}
+#intro .closer-h{color:#1d1d1f}
+#intro .closer-rail p{color:#1d1d1f}
+#intro .closer-rail figure{box-shadow:0 30px 60px -28px rgba(0,0,0,.35)}
+#intro .rail-ctrl.dark .round{background:#e8e8ed;color:#1d1d1f}
+#intro #value .val-r{box-shadow:0 6px 30px rgba(0,0,0,.06)}
+@media (hover:hover){#intro #value .val-r:hover{box-shadow:0 30px 60px -24px rgba(0,0,0,.28)}#intro #value .val-r:hover img{transform:scale(1.05)}}
+#intro #value .val-r{opacity:0;transform:translateY(50px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.8,.2,1),box-shadow .5s}
+#intro #value .val-l.in .val-r{opacity:1;transform:none}
+#intro #value .val-l.in .val-r:nth-child(2){transition-delay:.12s}#intro #value .val-l.in .val-r:nth-child(3){transition-delay:.24s}
+#intro .ln-img{filter:drop-shadow(0 30px 30px rgba(0,0,0,.2));transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+@media (hover:hover){#intro .ln-col:hover .ln-img{transform:translateY(-10px) scale(1.03)}}
+@media (prefers-reduced-motion:reduce){#intro #value .val-r{opacity:1;transform:none}}
+:root[data-contrast="high"] #intro>section,:root[data-contrast="high"] #intro .sc{background:#fff!important}
+:root[data-contrast="high"] #intro .sc :is(.gr2){background:none;-webkit-text-fill-color:#000;color:#000}
+:root[data-contrast="high"] #intro .sc :is(p,li>span,.sc-eb,h2,b){color:#000!important;-webkit-text-fill-color:#000}
+
+/* v50: promo teaser at end of intro */
+.ptease{padding:clamp(100px,12vw,160px) 0;text-align:center}
+.pt-eb{margin:0 0 10px;font-size:17px;font-weight:600;color:#0071e3}
+.pt-h{margin:0;font-size:clamp(36px,5.4vw,68px);font-weight:800;letter-spacing:-.045em;line-height:1.1;color:#1d1d1f}
+.ptease .gr2{background:linear-gradient(90deg,#0071e3,#7a5cff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.pt-grid{list-style:none;padding:0;margin:clamp(48px,6vw,80px) 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:20px;text-align:left}
+.pt-card a{display:flex;flex-direction:column;height:100%;min-height:440px;background:#fff;border-radius:28px;padding:32px 30px 0;color:#1d1d1f;text-decoration:none;overflow:hidden;box-shadow:0 6px 30px rgba(0,0,0,.06);transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s}
+@media (hover:hover){.pt-card a:hover{transform:translateY(-6px) scale(1.01);box-shadow:0 34px 60px -26px rgba(0,0,0,.3)}.pt-card a:hover .pt-vis img{transform:translateY(-8px)}}
+.pt-k{margin:0 0 10px;font-size:13px;font-weight:600;color:#6e6e73}
+.pt-card h3{margin:0;font-size:clamp(22px,2.2vw,28px);font-weight:700;letter-spacing:-.025em;line-height:1.25}
+.pt-vis{margin-top:auto;display:flex;align-items:flex-end;justify-content:center;padding:28px 0 26px}
+.pt-vis img{width:88%;filter:drop-shadow(0 26px 26px rgba(0,0,0,.2));transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.pt-duo img.a{width:74%}.pt-duo img.b{width:min(24%,110px);margin-left:-5%}
+.pt-card.rv2:nth-child(2){transition-delay:.1s}.pt-card.rv2:nth-child(3){transition-delay:.2s}
+.pt-cta{margin:clamp(40px,5vw,64px) 0 0}
+.pt-btn{display:inline-flex;align-items:center;gap:8px;background:#0071e3;color:#fff!important;border-radius:980px;padding:16px 32px;font-size:18px;font-weight:600;text-decoration:none;box-shadow:0 14px 30px -12px rgba(0,113,227,.6);transition:transform .3s,box-shadow .3s}
+.pt-btn:hover{transform:translateY(-2px) scale(1.03);box-shadow:0 20px 40px -14px rgba(0,113,227,.7)}
+@media (max-width:900px){.pt-grid{grid-template-columns:1fr;max-width:520px;margin-inline:auto}.pt-card a{min-height:360px}}
+:root[data-contrast="high"] .pt-card a{box-shadow:0 0 0 2px #000!important}
+:root[data-contrast="high"] .ptease .gr2{background:none;-webkit-text-fill-color:#000;color:#000}
+:root[data-contrast="high"] .pt-btn{background:#0040a8}
 </style>
 
 <div class="vfab" id="vfab" style="right:20px;bottom:96px">
@@ -1418,7 +1480,7 @@ footer .wrap{padding-block:2rem;display:grid;gap:.5rem}
 <body>
 <a class="skip" href="#main">본문 바로가기</a>
 
-<div class="gnav" role="navigation" aria-label="Relief 전체 메뉴"><div class="wrap"><a class="g-logo" href="#top" aria-label="Relief 처음으로">Relief</a><ul class="g-tabs"><li><button type="button" class="g-tab" data-col="intro" aria-expanded="false" aria-controls="gmega">소개</button></li><li><button type="button" class="g-tab" data-col="device" aria-expanded="false" aria-controls="gmega">기기</button></li><li><button type="button" class="g-tab" data-col="org" aria-expanded="false" aria-controls="gmega">기관</button></li><li><button type="button" class="g-tab" data-col="promo" aria-expanded="false" aria-controls="gmega">프로모션</button></li></ul><a class="g-cta" href="#contact">도입 상담</a></div><div class="g-mega" id="gmega" hidden><div class="g-cols"><div class="g-col" data-col="intro"><p class="g-cap">Relief를 알아보고</p><ul><li><a href="#intro">소개 처음으로</a></li><li><a href="#value">고객 가치</a></li><li><a href="#features">핵심 기능</a></li><li><a href="#design">자세히 들여다보기</a></li><li><a href="#lineup">라인업 비교</a></li></ul></div><div class="g-col" data-col="device"><p class="g-cap">손끝에 맞는 기기를 고르고</p><ul><li><a href="#p-pad">Relief pad</a></li><li><a href="#p-mini">Relief pad mini</a></li><li><a href="#p-kbd">점자 키보드 커버</a></li><li><a href="#p-folio">폴리오 케이스</a></li><li><a href="#p-aid">청각 보조기기</a></li><li><a href="#p-overlay">촉각 오버레이</a></li><li><a href="#device">전체 제품 보기</a></li></ul></div><div class="g-col" data-col="org"><p class="g-cap">기관 도입을 준비하고</p><ul><li><a href="#orgp">기관 도입</a></li><li><a href="#org-stats">정부·기관 지원</a></li><li><a href="#plans">구입 방식·가격</a></li><li><a href="#faq">자주 묻는 질문</a></li><li><a href="#contact">시연·도입 상담</a></li></ul></div><div class="g-col" data-col="promo"><p class="g-cap">혜택은 놓치지 않게</p><ul><li><a href="#promop">프로모션 처음으로</a></li><li><a href="#afa">ACCESS FOR ALL</a></li><li><a href="#strail">기관 할인</a></li><li><a href="#engrave">점자 이름 각인</a></li><li><a href="#access">홍보물 신청</a></li><li><a href="#contact" data-plan="무료 파일럿·방문 시연">무료 파일럿 신청</a></li></ul></div></div></div></div>
+<div class="gnav" role="navigation" aria-label="Relief 전체 메뉴"><div class="wrap"><a class="g-logo" href="#top" aria-label="Relief 처음으로">Relief</a><ul class="g-tabs"><li><button type="button" class="g-tab" data-col="intro" aria-expanded="false" aria-controls="gmega">소개</button></li><li><button type="button" class="g-tab" data-col="device" aria-expanded="false" aria-controls="gmega">기기</button></li><li><button type="button" class="g-tab" data-col="org" aria-expanded="false" aria-controls="gmega">기관</button></li><li><button type="button" class="g-tab" data-col="promo" aria-expanded="false" aria-controls="gmega">프로모션</button></li></ul><a class="g-cta" href="#contact">도입 상담</a></div><div class="g-mega" id="gmega" hidden><div class="g-cols"><div class="g-col" data-col="intro"><p class="g-cap">Relief를 알아보고</p><ul><li><a href="#intro">소개 처음으로</a></li><li><a href="#value">고객 가치</a></li><li><a href="#features">핵심 기능</a></li><li><a href="#design">자세히 들여다보기</a></li><li><a href="#lineup">프로모션 미리 보기</a></li></ul></div><div class="g-col" data-col="device"><p class="g-cap">손끝에 맞는 기기를 고르고</p><ul><li><a href="#p-pad">Relief pad</a></li><li><a href="#p-mini">Relief pad mini</a></li><li><a href="#p-kbd">점자 키보드 커버</a></li><li><a href="#p-folio">폴리오 케이스</a></li><li><a href="#p-aid">청각 보조기기</a></li><li><a href="#p-overlay">촉각 오버레이</a></li><li><a href="#device">전체 제품 보기</a></li></ul></div><div class="g-col" data-col="org"><p class="g-cap">기관 도입을 준비하고</p><ul><li><a href="#orgp">기관 도입</a></li><li><a href="#org-stats">정부·기관 지원</a></li><li><a href="#plans">구입 방식·가격</a></li><li><a href="#faq">자주 묻는 질문</a></li><li><a href="#contact">시연·도입 상담</a></li></ul></div><div class="g-col" data-col="promo"><p class="g-cap">혜택은 놓치지 않게</p><ul><li><a href="#promop">프로모션 처음으로</a></li><li><a href="#afa">ACCESS FOR ALL</a></li><li><a href="#strail">기관 할인</a></li><li><a href="#engrave">점자 이름 각인</a></li><li><a href="#access">홍보물 신청</a></li><li><a href="#contact" data-plan="무료 파일럿·방문 시연">무료 파일럿 신청</a></li></ul></div></div></div></div>
 <header class="bar">
   <div class="wrap">
     <a class="brand" href="#top" aria-label="Relief pad 처음으로">Relief pad</a>
@@ -1450,7 +1512,7 @@ footer .wrap{padding-block:2rem;display:grid;gap:.5rem}
   <div class="wrap hero-inner">
     <p class="wordmark" aria-hidden="true">Relief<i>pad</i></p>
     <h1 id="hero-title" class="sr-only">Relief pad</h1>
-    <figure class="hero-photo"><img src="assets/relief-pad-hero.jpg" width="1673" height="941" alt="어두운 배경 위 스탠드에 세운 Relief pad. 푸른 물결 화면 위로 유리알 같은 점자 핀이 빛나며 솟아 있습니다." fetchpriority="high"><span id="hero-tilt" hidden></span></figure>
+    <figure class="hero-photo"><img src="assets/relief-pad-hero-cut.webp" width="1235" height="793" alt="어두운 배경 위 스탠드에 세운 Relief pad. 푸른 물결 화면 위로 유리알 같은 점자 핀이 빛나며 솟아 있습니다." fetchpriority="high"><span id="hero-tilt" hidden></span></figure>
     <p class="lede">그래프도, 도표도, 이미지도.<br>이제 손끝으로 혼자 공부합니다.</p>
     <p class="price">개인 ₩1,990,000 · 교육기관 ₩1,790,000/대 · 공공기관 ₩1,590,000/대부터</p>
     <div class="ctas">
@@ -1469,7 +1531,7 @@ footer .wrap{padding-block:2rem;display:grid;gap:.5rem}
     <ol class="val-l">
       <li class="val-r"><div class="val-tx"><p class="val-k">이용자 경험</p><h3>그래프는 손끝으로,<br>글은 점자와 음성으로.</h3><p>그래프·도표·이미지는 촉각으로, 텍스트와 자료 내용은 점자·음성으로 제공합니다.</p></div><figure><img src="assets/relief-finger.jpg" alt="손끝으로 Relief pad의 점자를 읽는 모습." loading="lazy"></figure></li>
       <li class="val-r"><div class="val-tx"><p class="val-k">콘텐츠 전환</p><h3>강의 자료를<br>AI가 촉각으로.</h3><p>AI 기반 시각자료 변환으로 학습 자료를 촉각 콘텐츠로 제공합니다.</p></div><figure class="lt"><img src="assets/relief-graph.jpg" alt="그래프가 촉각으로 솟은 Relief pad 화면." loading="lazy"></figure></li>
-      <li class="val-r"><div class="val-tx"><p class="val-k">기관 지원</p><h3>기기부터 교육까지,<br>기관이 한 번에.</h3><p>기관별 콘텐츠 관리 SaaS에 기기 공급, 업데이트·유지보수, 담당자와 이용자 교육을 결합합니다.</p></div><figure><img src="assets/relief-pad-touch.jpg" alt="거치대에 세운 Relief pad." loading="lazy"></figure></li>
+      <li class="val-r"><div class="val-tx"><p class="val-k">기관 지원</p><h3>기기부터 교육까지,<br>기관이 한 번에.</h3><p>기관별 콘텐츠 관리 SaaS에 기기 공급, 업데이트·유지보수, 담당자와 이용자 교육을 결합합니다.</p></div><figure><img src="assets/relief-q-group.jpg" style="object-position:50% 45%" alt="캠퍼스 야외 테이블에서 여러 학생이 각자 Relief pad로 공부하고 있습니다." loading="lazy"></figure></li>
     </ol>
   </div>
 </section>
@@ -1581,40 +1643,16 @@ footer .wrap{padding-block:2rem;display:grid;gap:.5rem}
   </div>
 </section>
 
-<section class="sec lineup" id="lineup" aria-labelledby="lineup-title">
+<section class="sec ptease" id="lineup" aria-labelledby="pt-h">
   <div class="wrap">
-    <h2 class="ln-h" id="lineup-title">어떤 Relief가 맞을까요?</h2>
-    <div class="ln-grid">
-      <article class="ln-col">
-        <img class="ln-img" src="assets/relief-pad-gray-cut.webp" alt="Relief pad." loading="lazy">
-        <p class="ln-dots" aria-label="색상 두 가지"><i style="background:#a9c8ec"></i><i style="background:#5c5f66"></i></p>
-        <h3>Relief pad</h3>
-        <p class="ln-tag">넓은 화면으로 그래프와 지도를 한 번에.</p>
-        <p class="ln-price">₩1,590,000부터</p>
-        <p class="ln-btn"><a class="ln-buy" href="#p-pad">더 알아보기</a><a class="ln-more" href="#device">구입하기 ›</a></p>
-        <ul class="ln-spec">
-          <li><b>32×18</b>576핀 촉각 디스플레이</li>
-          <li><b>40칸</b>점자 셀</li>
-          <li><b>R2</b>촉각 엔진 · 핀 반응 0.2초</li>
-          <li><b>690g</b>최대 12시간 사용</li>
-        </ul>
-      </article>
-      <article class="ln-col">
-        <img class="ln-img" src="assets/relief-pad-gold-cut.webp" alt="Relief pad mini." loading="lazy">
-        <p class="ln-dots" aria-label="색상 두 가지"><i style="background:#5c5f66"></i><i style="background:#e8dcc4"></i></p>
-        <h3>Relief pad mini</h3>
-        <p class="ln-tag">한 손에 쏙, 매일 들고 다니는 Relief.</p>
-        <p class="ln-price">₩1,490,000부터</p>
-        <p class="ln-btn"><a class="ln-buy" href="#p-mini">더 알아보기</a><a class="ln-more" href="#device">구입하기 ›</a></p>
-        <ul class="ln-spec">
-          <li><b>24×14</b>336핀 촉각 디스플레이</li>
-          <li><b>20칸</b>점자 셀</li>
-          <li><b>R1</b>촉각 엔진 · 핀 반응 0.3초</li>
-          <li><b>420g</b>최대 10시간 사용</li>
-        </ul>
-      </article>
-    </div>
-    <p class="ln-all"><a href="#device">모든 기기와 액세서리 보기 ›</a></p>
+    <p class="pt-eb rv2">신학기 프로모션</p>
+    <h2 class="pt-h rv2" id="pt-h">지금 도입하면,<br><span class="gr2">더 많이 드립니다.</span></h2>
+    <ul class="pt-grid">
+      <li class="pt-card rv2"><a href="#promop"><p class="pt-k">대표 프로모션 · ACCESS FOR ALL</p><h3>촉각 태블릿을 사면<br>청각 보조기기를 함께.</h3><div class="pt-vis pt-duo"><img class="a" src="assets/relief-pad-float-cut.webp" alt="" loading="lazy"><img class="b" src="assets/relief-aid-cut.webp" alt="" loading="lazy"></div></a></li>
+      <li class="pt-card rv2"><a href="#promop"><p class="pt-k">핵심 혜택</p><h3>무료 파일럿.<br>체험은 ₩0.</h3><div class="pt-vis"><img src="assets/relief-graph-cut.webp" alt="" loading="lazy"></div></a></li>
+      <li class="pt-card rv2"><a href="#promop"><p class="pt-k">NEW · 신학기 증정</p><h3>케이스·파우치를<br>함께 드립니다.</h3><div class="pt-vis"><img src="assets/relief-pad-hero-cut.webp" alt="" loading="lazy"></div></a></li>
+    </ul>
+    <p class="pt-cta rv2"><a class="pt-btn" href="#promop">프로모션 바로 알아보기 <span aria-hidden="true">›</span></a></p>
   </div>
 </section>
 </div>
@@ -2355,7 +2393,7 @@ footer .wrap{padding-block:2rem;display:grid;gap:.5rem}
 <script>(function(){var els=document.querySelectorAll(".rv2");function cnt(root){root.querySelectorAll(".cnt").forEach(function(c){if(c.dataset.done)return;c.dataset.done=1;var to=parseFloat(c.dataset.to),d=+(c.dataset.dec||0),t0=null;if(!to){return}if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;function f(t){t0=t0||t;var k=Math.min(1,(t-t0)/1400),e=1-Math.pow(1-k,3);c.textContent=(to*e).toFixed(d);if(k<1)requestAnimationFrame(f)}requestAnimationFrame(f)})}
 if(!("IntersectionObserver" in window)){els.forEach(function(e){e.classList.add("in")});return}
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");cnt(e.target);io.unobserve(e.target)}})},{threshold:.15});els.forEach(function(e){io.observe(e)});
-document.querySelectorAll(".org-stats").forEach(function(e){io.observe(e)})})();</script>
+document.querySelectorAll(".org-stats").forEach(function(e){io.observe(e)});document.querySelectorAll("#value .val-l").forEach(function(e){io.observe(e)})})();</script>
 
 </body>
 </html>
