@@ -26,7 +26,8 @@
 | v20 | [/versions/v20/](https://service-marketing-03.github.io/versions/v20/) | 음성으로 듣기 버튼 섹션마다 다시 표시, 새 캠퍼스 사진 6장, 프로모션 카드를 애플 교육 카드 비율(4:5, 사진 60%)로, 스토어 5대·대여·개인 타일을 실사 사진으로 |
 | v21 | [/versions/v21/](https://service-marketing-03.github.io/versions/v21/) | 스토어 타일 6장 모두 흰 카드+아래 사진, 주황 라벨 제거, 프로모션 1·2번째 카드 이전 사진으로, 핵심 기능 3번째 사진 교체 |
 | v22 | [/versions/v22/](https://service-marketing-03.github.io/versions/v22/) | 스토어(기관 할인) 카드 6장을 이전 모양(색 배경·기기 컷·×5·달력·앱 배지)으로 되돌리고 주황 라벨만 제거 |
-| v56 (현재) | [/versions/v56/](https://service-marketing-03.github.io/versions/v56/) | 기술 섹션 애플 벤토 디자인, 음성 버튼이 현재 페이지 내용 읽도록 수정 |
+| v57 (현재) | [/versions/v57/](https://service-marketing-03.github.io/versions/v57/) | 기술 타일을 실사 사진으로 교체 |
+| v56 | [/versions/v56/](https://service-marketing-03.github.io/versions/v56/) | 기술 섹션 애플 벤토 디자인, 음성 버튼이 현재 페이지 내용 읽도록 수정 |
 | v55 | [/versions/v55/](https://service-marketing-03.github.io/versions/v55/) | 소개에 '어떻게 가능할까요?' 기술 설명 추가(기술 사양과 프로모션 사이) |
 | v54 | [/versions/v54/](https://service-marketing-03.github.io/versions/v54/) | 프로모션에 점자 키보드 커버 함께 구매 할인 추가(7가지 혜택) |
 | v53 | [/versions/v53/](https://service-marketing-03.github.io/versions/v53/) | 고객 가치 세 번째 사진을 가로로 |
