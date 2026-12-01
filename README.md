@@ -26,7 +26,8 @@
 | v20 | [/versions/v20/](https://service-marketing-03.github.io/versions/v20/) | 음성으로 듣기 버튼 섹션마다 다시 표시, 새 캠퍼스 사진 6장, 프로모션 카드를 애플 교육 카드 비율(4:5, 사진 60%)로, 스토어 5대·대여·개인 타일을 실사 사진으로 |
 | v21 | [/versions/v21/](https://service-marketing-03.github.io/versions/v21/) | 스토어 타일 6장 모두 흰 카드+아래 사진, 주황 라벨 제거, 프로모션 1·2번째 카드 이전 사진으로, 핵심 기능 3번째 사진 교체 |
 | v22 | [/versions/v22/](https://service-marketing-03.github.io/versions/v22/) | 스토어(기관 할인) 카드 6장을 이전 모양(색 배경·기기 컷·×5·달력·앱 배지)으로 되돌리고 주황 라벨만 제거 |
-| v70 (현재) | [/versions/v70/](https://service-marketing-03.github.io/versions/v70/) | 손 옆모습 사진을 덜 확대해 선명하게(기기 전체가 보이게) |
+| v71 (현재) | [/versions/v71/](https://service-marketing-03.github.io/versions/v71/) | 프로모션 음성에서 기관 내용이 읽히던 문제 수정 |
+| v70 | [/versions/v70/](https://service-marketing-03.github.io/versions/v70/) | 손 옆모습 사진을 덜 확대해 선명하게(기기 전체가 보이게) |
 | v69 | [/versions/v69/](https://service-marketing-03.github.io/versions/v69/) | 보청기·손 옆모습·핀 확대·모서리 사진 AI 업스케일, 스탠드 장면 사진 교체 |
 | v68 | [/versions/v68/](https://service-marketing-03.github.io/versions/v68/) | 보다 자세히 들여다보기 원래 사진(핀 확대·모서리)으로 복구 |
 | v67 | [/versions/v67/](https://service-marketing-03.github.io/versions/v67/) | 보다 자세히 들여다보기 사진 선명하게(원본 전체·16:9) |
