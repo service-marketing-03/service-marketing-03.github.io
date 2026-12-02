@@ -1683,6 +1683,26 @@ footer .wrap{padding-block:2rem;display:grid;gap:.5rem}
 
 /* v73: photo rises together with the text */
 .ps-p .ps-tx>*,.ps-p .ps-fig{transition-delay:0s!important}
+
+/* v75: tech flow as Toss-style step cards */
+.tc-flow2{max-width:1100px!important;grid-template-columns:repeat(4,1fr)!important;gap:16px;counter-reset:none}
+.tc-flow2:before{display:none!important}
+.tc-flow2 li{align-items:flex-start!important;text-align:left;gap:0!important;background:#fff;border-radius:28px;padding:28px 26px 30px;box-shadow:0 1px 2px rgba(0,0,0,.04),0 12px 32px -12px rgba(0,0,0,.08);transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
+.tc-flow2 li:hover{transform:translateY(-4px);box-shadow:0 1px 2px rgba(0,0,0,.04),0 22px 44px -16px rgba(0,0,0,.16)}
+.tc-flow2 li+li:before{content:"";position:absolute;left:-14px;top:50%;width:12px;height:12px;margin-top:-6px;border-right:2px solid #c7c7cc;border-top:2px solid #c7c7cc;transform:translateX(-2px) rotate(45deg) scale(.6)}
+.tc-flow2 .fl-n{font-size:12px;font-weight:700;letter-spacing:.06em;color:#86868b}
+.tc-flow2 .fl-ic{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;margin:18px 0 26px}
+.tc-flow2 .fl-ic svg{width:26px;height:26px}
+.tc-flow2 .fl-1 .fl-ic{background:#e8f1fd;color:#0a66d8}
+.tc-flow2 .fl-2 .fl-ic{background:#eceafe;color:#5b4fe0}
+.tc-flow2 .fl-3 .fl-ic{background:#f2e9fe;color:#8a46d8}
+.tc-flow2 .fl-4 .fl-ic{background:#1d1d1f;color:#fff}
+.tc-flow2 strong{font-size:21px!important;letter-spacing:-.03em}
+.tc-flow2 small{margin-top:6px;font-size:15px!important;color:#6e6e73!important;line-height:1.45}
+@media (max-width:900px){.tc-flow2{grid-template-columns:1fr 1fr!important;row-gap:16px!important}.tc-flow2 li+li:before{display:none}}
+@media (max-width:480px){.tc-flow2 li{padding:22px 20px 24px;border-radius:22px}.tc-flow2 .fl-ic{margin:14px 0 18px;width:46px;height:46px}.tc-flow2 strong{font-size:18px!important}.tc-flow2 small{font-size:13px!important}}
+:root[data-contrast="high"] .tc-flow2 li{box-shadow:0 0 0 2px #000}
+:root[data-contrast="high"] .tc-flow2 .fl-n{color:#000}
 </style>
 
 <div class="vfab" id="vfab" style="right:20px;bottom:96px">
@@ -1876,7 +1896,7 @@ footer .wrap{padding-block:2rem;display:grid;gap:.5rem}
     <p class="tech-sub rv2">이미 쓰이고 있는 기술을, 하나의 패드로.</p>
     <div class="rv2 tech-ls"><button class="listen" type="button" data-listen="tech" aria-pressed="false"><span class="ll">음성으로 듣기</span><span class="ldots" aria-hidden="true"></span><span class="lc" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M5 2.8l8.2 5.2L5 13.2z" fill="currentColor"/></svg></span></button></div>
     <ul class="tc-grid"><li class="tc t-a rv2"><div class="tc-tx"><p class="tc-k">압전 점자 셀</p><h3 class="tc-h">핀을 밀어 올리는<br>검증된 방식.</h3><p class="tc-p">전압을 주면 미세하게 휘는 압전(피에조) 소자가 핀을 밀어 올립니다. 점자정보단말기에 이미 오래 쓰여 온 방식입니다.</p></div><figure class="tc-fig"><img src="assets/relief-t-notetaker.jpg" alt="점자정보단말기의 점자 셀 위에 손을 올린 모습." loading="lazy" style="object-position:50% 60%"></figure></li><li class="tc t-b rv2"><div class="tc-tx"><p class="tc-k">촉각 그래픽 디스플레이</p><h3 class="tc-h"><span class="tv-big">576</span>개의 핀.</h3><p class="tc-p">핀을 격자로 놓아 그래프와 도형을 표시하는 다중 라인 촉각 디스플레이는 이미 상용 제품이 있습니다. Relief는 32×18, 576핀으로 크기와 가격을 낮춥니다.</p></div><figure class="tc-fig"><img src="assets/relief-graph.jpg" alt="그래프가 핀으로 솟아오른 Relief pad." loading="lazy" style="object-position:50% 55%"></figure></li><li class="tc t-c rv2"><div class="tc-tx"><p class="tc-k">문서·차트 인식 AI</p><h3 class="tc-h">그래프를 읽고,<br>손끝으로 옮깁니다.</h3><p class="tc-p">문자 인식(OCR)과 차트 인식 AI가 그래프의 축과 데이터를 읽고, 윤곽선을 단순화해 핀 해상도에 맞는 촉각 그래픽으로 바꿉니다.</p></div><figure class="tc-fig"><img src="assets/relief-desk.jpg" alt="Relief pad의 촉각 그래픽을 손끝으로 읽는 모습." loading="lazy" style="object-position:50% 45%"></figure></li><li class="tc t-d rv2"><div class="tc-tx"><p class="tc-k">점자 번역 · 음성 합성</p><h3 class="tc-h">점자로 만지고,<br>소리로 듣고.</h3><p class="tc-p">오픈소스 점자 번역 엔진과 음성 합성(TTS)으로 텍스트를 한국 점자와 음성으로 함께 출력하고, 화면낭독기와 블루투스로 연결됩니다.</p></div><figure class="tc-fig"><img src="assets/relief-t-braille.jpg" alt="벽에 새겨진 점자." loading="lazy" style="object-position:30% 40%"></figure></li></ul>
-    <ol class="tc-flow rv2" aria-label="동작 순서"><li><span class="n">1</span><strong>강의 PDF</strong><small>교수님 자료 그대로</small></li><li><span class="n">2</span><strong>AI 인식</strong><small>OCR · 차트 인식</small></li><li><span class="n">3</span><strong>핀 배치</strong><small>윤곽 단순화</small></li><li><span class="n">4</span><strong>출력</strong><small>576핀 + 점자 · 음성</small></li></ol>
+    <ol class="tc-flow tc-flow2 rv2" aria-label="동작 순서"><li class="fl-1"><span class="fl-n">STEP 01</span><span class="fl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 3h7l5 5v12a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M14 3v5h5M9 13h6M9 17h4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span><strong>강의 PDF</strong><small>교수님 자료 그대로</small></li><li class="fl-2"><span class="fl-n">STEP 02</span><span class="fl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M8 15l3-4 2 2 3-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><strong>AI 인식</strong><small>OCR · 차트 인식</small></li><li class="fl-3"><span class="fl-n">STEP 03</span><span class="fl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="1.7" fill="currentColor"/><circle cx="6" cy="12" r="1.7" fill="currentColor"/><circle cx="12" cy="6" r="1.7" fill="currentColor"/><circle cx="12" cy="12" r="1.7" fill="currentColor"/><circle cx="12" cy="18" r="1.7" fill="currentColor"/><circle cx="18" cy="12" r="1.7" fill="currentColor"/><circle cx="18" cy="18" r="1.7" fill="currentColor"/></svg></span><strong>핀 배치</strong><small>윤곽 단순화</small></li><li class="fl-4"><span class="fl-n">STEP 04</span><span class="fl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 11V6.5a1.5 1.5 0 0 1 3 0V11m0-1.5V5a1.5 1.5 0 0 1 3 0v5m0-1a1.5 1.5 0 0 1 3 0v2m0 0a1.5 1.5 0 0 1 3 0v3a6 6 0 0 1-6 6h-1a6 6 0 0 1-5.2-3L5 14.5a1.5 1.5 0 0 1 2.6-1.5L9 15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><strong>출력</strong><small>576핀 + 점자 · 음성</small></li></ol>
     <p class="tech-note rv2">기술 설명은 기획 단계의 구현 방안이며, 실제 사양은 개발 과정에서 달라질 수 있습니다.</p>
   </div>
 </section>
