@@ -2704,10 +2704,17 @@ pp.addEventListener("click",function(){user=!user;upd();if(!user){step();start()
 document.querySelectorAll('[data-rail="crail"]').forEach(function(b){b.addEventListener("click",start)});
 new IntersectionObserver(function(es){vis=es[0].isIntersecting},{threshold:.4}).observe(r);upd();start()})();</script>
 <script>(function(){if(!("IntersectionObserver" in window)||matchMedia("(prefers-reduced-motion: reduce)").matches)return;
-var SEL=".tc-flow2>li,.tech .tc,.cp-col,.org-stats li,.st-tile,.ln-grid>*,.pt-card,.acc-card,.faq details,.ccard,.rcard,#main section h2,#main section .sub,#main section .gv-note,#main section .tech-note,.contact form>*,.org-h2";
+var SEL="#design .closer-h,#design .closer-rail,#design .rail-ctrl,#design .wrap>.copy,#design .wrap>.more,.tc-flow2>li,.tech .tc,.cp-col,.org-stats li,.st-tile,.ln-grid>*,.pt-card,.acc-card,.faq details,.ccard,.rcard,#main section h2,#main section .sub,#main section .gv-note,#main section .tech-note,.contact form>*,.org-h2";
 var els=[].slice.call(document.querySelectorAll(SEL)).filter(function(el){if(el.classList.contains("rv2")||el.closest(".rv2,.ps-p,.ps,.hero,.pr-hero,[aria-hidden='true'],.gallery,[id$='rail'],.cr,.lu-wrap,header,footer,dialog"))return false;var r=el.getBoundingClientRect();if(r.top<innerHeight&&r.bottom>0&&el.offsetParent!==null)return false;return true});
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("tz-in");io.unobserve(e.target)}})},{threshold:0,rootMargin:"0px 0px -12% 0px"});
 els.forEach(function(el){var sib=el.parentElement?[].filter.call(el.parentElement.children,function(c){return els.indexOf(c)>-1}):[];var i=sib.indexOf(el);el.style.setProperty("--tzd",Math.min(i,5)*0.09+"s");el.classList.add("tz");io.observe(el)})})();</script>
+<script>(function(){if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+/* hero: pieces rise in one by one on load */
+var h=[].slice.call(document.querySelectorAll("#top .hero-inner>*:not(.sr-only),#top .ctas>*"));h=h.filter(function(e){return !e.classList.contains("ctas")});
+h.forEach(function(e,i){e.classList.add("tz");e.style.setProperty("--tzd",(0.15+i*0.12)+"s")});
+requestAnimationFrame(function(){requestAnimationFrame(function(){h.forEach(function(e){e.classList.add("tz-in")})})});
+/* stagger existing reveal pieces that sit side by side */
+var seen=new Set();document.querySelectorAll(".rv2").forEach(function(e){var p=e.parentElement;if(!p||seen.has(p))return;seen.add(p);var k=[].filter.call(p.children,function(c){return c.classList.contains("rv2")});if(k.length<2)return;k.forEach(function(c,i){if(!c.style.transitionDelay)c.style.transitionDelay=Math.min(i,5)*0.12+"s"})})})();</script>
 
 </body>
 </html>
