@@ -1708,6 +1708,11 @@ footer .wrap{padding-block:2rem;display:grid;gap:.5rem}
 .tz{opacity:0;transform:translateY(42px);transition:opacity .7s cubic-bezier(.2,.8,.2,1),transform .8s cubic-bezier(.2,.8,.2,1);transition-delay:var(--tzd,0s)}
 .tz.tz-in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.tz{opacity:1;transform:none;transition:none}}
+
+/* v79: mini hand photo shown smaller so it stays sharp */
+.pvp-wide.pvp-hand{background:linear-gradient(100deg,#5e5759 0%,#454246 35%,#323135 65%,#29292c 100%);display:grid;place-items:center}
+.pvp-wide.pvp-hand img{position:static!important;width:min(70%,1000px)!important;height:auto!important;object-fit:contain!important;-webkit-mask-image:linear-gradient(to right,transparent 0,#000 16%,#000 84%,transparent 100%),linear-gradient(to bottom,transparent 0,#000 22%,#000 80%,transparent 100%);mask-image:linear-gradient(to right,transparent 0,#000 16%,#000 84%,transparent 100%),linear-gradient(to bottom,transparent 0,#000 22%,#000 80%,transparent 100%);-webkit-mask-composite:source-in;mask-composite:intersect}
+@media (max-width:640px){.pvp-wide.pvp-hand img{width:96%!important}}
 </style>
 
 <div class="vfab" id="vfab" style="right:20px;bottom:96px">
@@ -2416,7 +2421,7 @@ footer .wrap{padding-block:2rem;display:grid;gap:.5rem}
       {h:"책상 위의 강의실.",s:"수업 전에 먼저 읽고, 수업 중엔 함께 따라가고.",img:"relief-desk",alt:"책상 위 Relief pad의 그래프를 손끝으로 읽는 모습.",p:"<b>하루 종일 12시간.</b> 저전력 구동부 덕분에 충전 걱정 없이 수업을 듣습니다."}],
       spec:[["디스플레이","촉각 핀 576개 (32×18) · 핀 높이 3단계"],["점자·음성","점자 셀 40칸 · 동시 음성 출력"],["엔진","R2 촉각 엔진 · 핀 반응 0.2초"],["크기·무게","두께 9mm · 690g"],["배터리","최대 12시간 · USB‑C 충전"],["가격","개인 ₩1,990,000 · 교육기관 ₩1,790,000/대 · 공공기관 ₩1,590,000/대 (5대 이상)"]]},
     mini:{cut:"relief-pad-gold-cut",noPrice:true,sec:[
-      {h:"한 손에 쏙.",s:"420g, 매일 들고 다니는 Relief.",img:"relief-hand-hd",cls:"pvp-pano",alt:"한 손 위에 가볍게 올린 얇은 Relief pad mini.",p:"<b>강의실에서 도서관까지.</b> 한 손으로 가볍게 들고 다닙니다."},
+      {h:"한 손에 쏙.",s:"420g, 매일 들고 다니는 Relief.",img:"relief-hand-4x",cls:"pvp-pano pvp-hand",alt:"한 손 위에 가볍게 올린 얇은 Relief pad mini.",p:"<b>강의실에서 도서관까지.</b> 한 손으로 가볍게 들고 다닙니다."},
       {h:"작아져도, 그대로.",s:"수업 자료는 하나도 줄지 않게.",img:"relief-pad-tilt",alt:"비스듬히 놓인 Relief pad mini.",p:"<b>336개의 핀과 점자 20칸.</b> 작은 화면에 맞춰 그래프를 자동으로 다시 그립니다."},
       {two:[["relief-mini-duo","겹쳐 놓은 스페이스 그레이와 스타라이트 Relief pad mini.","<b>두 가지 색.</b> 스페이스 그레이와 스타라이트."],["relief-mini-battery","배터리 10시간을 나타낸 그림.","<b>최대 10시간.</b> 하루 수업을 충전 없이 버팁니다."]]}],
       spec:[["디스플레이","촉각 핀 336개 (24×14) · 핀 높이 2단계"],["점자·음성","점자 셀 20칸 · 동시 음성 출력"],["엔진","R1 촉각 엔진 · 핀 반응 0.3초"],["무게","420g"],["배터리","최대 10시간 · USB‑C 충전"],["가격","₩1,490,000부터"]]},
