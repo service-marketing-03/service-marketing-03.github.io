@@ -26,7 +26,8 @@
 | v20 | [/versions/v20/](https://service-marketing-03.github.io/versions/v20/) | 음성으로 듣기 버튼 섹션마다 다시 표시, 새 캠퍼스 사진 6장, 프로모션 카드를 애플 교육 카드 비율(4:5, 사진 60%)로, 스토어 5대·대여·개인 타일을 실사 사진으로 |
 | v21 | [/versions/v21/](https://service-marketing-03.github.io/versions/v21/) | 스토어 타일 6장 모두 흰 카드+아래 사진, 주황 라벨 제거, 프로모션 1·2번째 카드 이전 사진으로, 핵심 기능 3번째 사진 교체 |
 | v22 | [/versions/v22/](https://service-marketing-03.github.io/versions/v22/) | 스토어(기관 할인) 카드 6장을 이전 모양(색 배경·기기 컷·×5·달력·앱 배지)으로 되돌리고 주황 라벨만 제거 |
-| v76 (현재) | [/versions/v76/](https://service-marketing-03.github.io/versions/v76/) | 스탠드 장면을 relief-pad-touch 사진으로 교체 |
+| v77 (현재) | [/versions/v77/](https://service-marketing-03.github.io/versions/v77/) | 스크롤하면 카드·제목이 아래에서 차례로 떠오르는 효과(토스 참고) |
+| v76 | [/versions/v76/](https://service-marketing-03.github.io/versions/v76/) | 스탠드 장면을 relief-pad-touch 사진으로 교체 |
 | v75 | [/versions/v75/](https://service-marketing-03.github.io/versions/v75/) | 기술 4단계를 아이콘이 있는 카드형으로 |
 | v74 | [/versions/v74/](https://service-marketing-03.github.io/versions/v74/) | 스탠드 장면 사진을 테두리 깨끗한 원본 사진으로 교체 |
 | v73 | [/versions/v73/](https://service-marketing-03.github.io/versions/v73/) | 패널의 사진과 글이 함께 올라오도록 |
