@@ -26,7 +26,8 @@
 | v20 | [/versions/v20/](https://service-marketing-03.github.io/versions/v20/) | 음성으로 듣기 버튼 섹션마다 다시 표시, 새 캠퍼스 사진 6장, 프로모션 카드를 애플 교육 카드 비율(4:5, 사진 60%)로, 스토어 5대·대여·개인 타일을 실사 사진으로 |
 | v21 | [/versions/v21/](https://service-marketing-03.github.io/versions/v21/) | 스토어 타일 6장 모두 흰 카드+아래 사진, 주황 라벨 제거, 프로모션 1·2번째 카드 이전 사진으로, 핵심 기능 3번째 사진 교체 |
 | v22 | [/versions/v22/](https://service-marketing-03.github.io/versions/v22/) | 스토어(기관 할인) 카드 6장을 이전 모양(색 배경·기기 컷·×5·달력·앱 배지)으로 되돌리고 주황 라벨만 제거 |
-| v80 (현재) | [/versions/v80/](https://service-marketing-03.github.io/versions/v80/) | 새 기획안 반영: 가격(정상가 650만·출시 할인 599만·기관 600만/대·렌탈), 경쟁제품 가격 비교, 정부 지원 80%, 관련 법령·참고자료, 자주 묻는 질문 |
+| v81 (현재) | [/versions/v81/](https://service-marketing-03.github.io/versions/v81/) | Relief pad mini 삭제(새 기획안에 없음) |
+| v80 | [/versions/v80/](https://service-marketing-03.github.io/versions/v80/) | 새 기획안 반영: 가격(정상가 650만·출시 할인 599만·기관 600만/대·렌탈), 경쟁제품 가격 비교, 정부 지원 80%, 관련 법령·참고자료, 자주 묻는 질문 |
 | v79 | [/versions/v79/](https://service-marketing-03.github.io/versions/v79/) | 기기(mini) 페이지 손 사진을 덜 확대해 선명하게 |
 | v78 | [/versions/v78/](https://service-marketing-03.github.io/versions/v78/) | 소개 페이지: 첫 화면·보다 자세히 들여다보기 떠오름 효과, 나란한 요소 차례로 등장 |
 | v77 | [/versions/v77/](https://service-marketing-03.github.io/versions/v77/) | 스크롤하면 카드·제목이 아래에서 차례로 떠오르는 효과(토스 참고) |
