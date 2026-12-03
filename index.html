@@ -1738,6 +1738,32 @@ footer .wrap{padding-block:2rem;display:grid;gap:.5rem}
 :root[data-contrast="high"] .law,:root[data-contrast="high"] .law-l li{background:#fff!important;box-shadow:0 0 0 2px #000}
 :root[data-contrast="high"] .law-d,:root[data-contrast="high"] .law-r,:root[data-contrast="high"] .law-a{color:#000}
 :root[data-contrast="high"] .cp-bars .cb-t{background:#fff;box-shadow:inset 0 0 0 2px #000}:root[data-contrast="high"] .cp-bars .cb-t i{background:#000}:root[data-contrast="high"] .cp-bars li.me .cb-t i{background:#0040a8}
+
+/* v82: Apple-style gov numbers + laws as a spec list */
+.gv-nums b.gv-word{font-size:clamp(26px,2.6vw,36px);letter-spacing:-.04em;line-height:1;padding-top:clamp(10px,1.4vw,20px);height:clamp(44px,5vw,68px);box-sizing:border-box}
+.gv-card{display:flex;flex-direction:column}
+.gv-p{border-top:1px solid #e8e8ed;padding-top:24px}
+.gv-p+.gv-p{border-top:0;padding-top:0}
+.law{background:none!important;padding:0!important;max-width:980px;margin-top:clamp(90px,10vw,140px)!important;box-shadow:none!important}
+.law-eb{margin:0;text-align:center;font-size:17px;font-weight:600;color:#6e6e73}
+.law-h{margin:8px 0 0!important;text-align:center;font-size:clamp(36px,5vw,56px)!important;font-weight:700!important;letter-spacing:-.045em!important;line-height:1.1}
+.law-sub{margin:16px auto 0;text-align:center;font-size:clamp(17px,1.5vw,21px);line-height:1.5;color:#6e6e73}
+.law-l{display:block!important;margin:clamp(40px,5vw,64px) 0 0!important;border-top:1px solid #d2d2d7}
+.law-l li{background:none!important;border-radius:0!important;padding:32px 0!important;border-bottom:1px solid #d2d2d7;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:48px;align-items:start}
+.law-n{grid-column:1;font-size:21px!important;font-weight:600!important;letter-spacing:-.025em;line-height:1.35}
+.law-a{grid-column:1;margin-top:8px!important;font-size:14px!important;font-weight:500!important;color:#6e6e73!important}
+.law-d{grid-column:2;grid-row:1/span 2;margin:0!important;font-size:17px!important;line-height:1.6;color:#1d1d1f!important}
+.law-h2{margin:48px 0 12px;font-size:14px;font-weight:600;color:#1d1d1f;letter-spacing:0}
+.law-r{font-size:12px!important;line-height:1.6;color:#6e6e73!important;gap:4px!important;padding-left:1.4em}
+.law .gv-note{margin-top:14px;font-size:12px}
+.law-l li{opacity:0;transform:translateY(30px);transition:opacity .7s ease,transform .8s cubic-bezier(.2,.8,.2,1)}
+.law.law-in .law-l li{opacity:1;transform:none}
+.law.law-in .law-l li:nth-child(2){transition-delay:.1s}.law.law-in .law-l li:nth-child(3){transition-delay:.2s}.law.law-in .law-l li:nth-child(4){transition-delay:.3s}
+@media (prefers-reduced-motion:reduce){.law-l li{opacity:1;transform:none;transition:none}}
+@media (max-width:760px){.law-l li{grid-template-columns:1fr;row-gap:0;padding:24px 0!important}.law-d{grid-column:1;grid-row:auto;margin-top:12px!important;font-size:15px!important}.law-n{font-size:18px!important}}
+:root[data-contrast="high"] .law-l,:root[data-contrast="high"] .law-l li{border-color:#000}
+:root[data-contrast="high"] .law-l li{box-shadow:none!important;opacity:1;transform:none}
+:root[data-contrast="high"] .law-eb,:root[data-contrast="high"] .law-sub,:root[data-contrast="high"] .law-a{color:#000!important}
 </style>
 
 <div class="vfab" id="vfab" style="right:20px;bottom:96px">
@@ -2017,15 +2043,15 @@ footer .wrap{padding-block:2rem;display:grid;gap:.5rem}
       </article>
       <article class="gv-card rv2">
         <p class="gv-k">과학기술정보통신부 · 정보통신보조기기 보급사업</p>
-        <div class="gv-nums"><div><b>80<small>%</small></b><span>일반 등록 장애인 지원</span></div><div><b>+<small>추가</small></b><span>기초생활수급자·차상위 추가 지원</span></div></div>
+        <div class="gv-nums"><div><b>80<small>%</small></b><span>일반 등록 장애인 지원</span></div><div><b class="gv-word">추가 지원</b><span>기초생활수급자·차상위</span></div></div>
         <p class="gv-p">과학기술정보통신부와 한국지능정보사회진흥원, 지방자치단체가 추진하며 <b>등록 장애인의 정보통신보조기기 구매 비용</b>을 지원합니다.</p><p class="gv-p" style="margin-top:10px">제품과 신청자 선정 및 세부 기준이 적용됩니다.</p>
       </article>
     </div>
     <p class="gv-note rv2">2026년 사업 기준이며, 지원 대상과 금액은 사업 공고에 따라 달라질 수 있습니다.</p>
-    <div class="law rv2" id="law" aria-labelledby="law-h">
-      <h3 class="law-h" id="law-h">관련 법령</h3>
+    <div class="law" id="law" aria-labelledby="law-h">
+      <p class="law-eb">근거 법령</p><h3 class="law-h" id="law-h">관련 법령.</h3><p class="law-sub">Relief 도입과 정부 지원은 이 법령들에 근거합니다.</p>
       <ul class="law-l"><li><p class="law-n">장애인 등에 대한 특수교육법</p><p class="law-a">제30조 장애학생지원센터 · 제31조 편의제공 등</p><p class="law-d">대학이 장애학생지원센터를 두고, 장애학생에게 학습 보조기기 등 편의를 제공하도록 정합니다.</p></li><li><p class="law-n">장애인차별금지 및 권리구제 등에 관한 법률</p><p class="law-a">제14조 정당한 편의제공 의무</p><p class="law-d">교육기관이 장애학생의 수업 참여를 위해 보조기기 등 정당한 편의를 제공하도록 정합니다.</p></li><li><p class="law-n">지능정보화 기본법</p><p class="law-a">장애인·고령자 등의 정보 접근 보장</p><p class="law-d">정보통신보조기기 보급사업의 근거가 되는 법입니다.</p></li><li><p class="law-n">장애인·노인 등을 위한 보조기기 지원 및 활용촉진에 관한 법률</p><p class="law-a">보조기기 지원</p><p class="law-d">장애인의 보조기기 구매와 활용을 지원하는 근거가 됩니다.</p></li></ul>
-      <h3 class="law-h law-h2">참고자료</h3>
+      <h3 class="law-h2">참고자료</h3>
       <ol class="law-r"><li>2026 정보통신보조기기 보급 활성화 사업 · 제품 목록(닷패드·브레일 이모션·한소네7 가격)</li><li>교육부 2026 대학 장애학생지원센터 운영지원 사업 · 대학 및 개인 대상 보조기기 지원 한도</li><li>경기도 2026 정보통신보조기기 보급사업 수정 공고 · 제품 가격 지원 및 신청자 선정 기준</li></ol>
       <p class="gv-note">법령 원문은 <a href="https://www.law.go.kr" target="_blank" rel="noopener">국가법령정보센터</a>에서 확인할 수 있습니다.</p>
     </div>
@@ -2354,7 +2380,7 @@ footer .wrap{padding-block:2rem;display:grid;gap:.5rem}
   var synth=window.speechSynthesis,speakStatus=document.getElementById("speech-status"),current=null,hideT=null;
   var SCRIPT="Relief pad. 그래프도, 도표도, 이미지도. 이제 손끝으로 혼자 공부합니다. Relief는 촉각 태블릿과 콘텐츠 변환·관리 서비스입니다. 강의 자료 속 그래프와 도표를 AI가 촉각 그래픽으로 바꾸고, 576개의 핀이 그 모양을 손끝에 그려 냅니다. 글자와 자료 내용은 점자와 음성으로 함께 안내합니다. 대학교 장애학생지원센터를 시작으로 특수학교와 공공기관까지, 기관이 도입하고 시각장애 학생이 직접 씁니다. 무료 파일럿과 방문 시연으로 먼저 써 보시고, 대표 프로모션 액세스 포 올로 촉각 태블릿 구매 시 청각 보조기기를 함께 드립니다. 도입 문의는 페이지 아래쪽 신청 양식을 이용해 주세요.";
   function say(msg){speakStatus.textContent=msg;speakStatus.hidden=false;clearTimeout(hideT);hideT=setTimeout(function(){speakStatus.hidden=true},4000)}
-  var GROUP={features:"#features,.sc-f",sales:"#promo-top,#promop .ps-p,#sales"};function textOf(id){var out=[];var secs=GROUP[id]?document.querySelectorAll(GROUP[id]):[document.getElementById(id)];secs.forEach(function(sec){if(!sec)return;sec.querySelectorAll("h2,h3,h4,.law-n,.law-a,.law-d,.law-r li,.cp-bars li,.gv-sub,.gv-k,.gv-nums div,.gv-p,.cp-tag,.cp-col dt,.cp-col dd,.tc-p,.tech-sub,.tc-flow li,.sc-lead,.sc-lead2,.ps-sub,.ps-txt,.pr-nums li,.org-sub,.st-sub,.afa-p,.lu-t,.pq-p,.sub,.bw-pr,.bway li,.gov-row div,.rcard p,.slide p,.sblock p,.tiers li,.srow .copy,.stat,.ccard p,.acc-card p,.plan p,.plan li,.val-tx p,.bway li,.bw-pr").forEach(function(el){if(el.closest(".gallery"))return;if(!el.closest("[aria-hidden='true']")||el.closest(".slide"))out.push(el.innerHTML.replace(/<br\s*\/?>/gi," ").replace(/<[^>]+>/g," ").replace(/&amp;/g,"&").replace(/\s+/g," ").trim())})});return out.join(". ").replace(/\.\./g,".")}
+  var GROUP={features:"#features,.sc-f",sales:"#promo-top,#promop .ps-p,#sales"};function textOf(id){var out=[];var secs=GROUP[id]?document.querySelectorAll(GROUP[id]):[document.getElementById(id)];secs.forEach(function(sec){if(!sec)return;sec.querySelectorAll("h2,h3,h4,.law-eb,.law-sub,.law-n,.law-a,.law-d,.law-r li,.cp-bars li,.gv-sub,.gv-k,.gv-nums div,.gv-p,.cp-tag,.cp-col dt,.cp-col dd,.tc-p,.tech-sub,.tc-flow li,.sc-lead,.sc-lead2,.ps-sub,.ps-txt,.pr-nums li,.org-sub,.st-sub,.afa-p,.lu-t,.pq-p,.sub,.bw-pr,.bway li,.gov-row div,.rcard p,.slide p,.sblock p,.tiers li,.srow .copy,.stat,.ccard p,.acc-card p,.plan p,.plan li,.val-tx p,.bway li,.bw-pr").forEach(function(el){if(el.closest(".gallery"))return;if(!el.closest("[aria-hidden='true']")||el.closest(".slide"))out.push(el.innerHTML.replace(/<br\s*\/?>/gi," ").replace(/<[^>]+>/g," ").replace(/&amp;/g,"&").replace(/\s+/g," ").trim())})});return out.join(". ").replace(/\.\./g,".")}
   var PLAY='<svg viewBox="0 0 16 16"><path d="M5 2.8l8.2 5.2L5 13.2z" fill="currentColor"/></svg>',PAUSE='<svg viewBox="0 0 16 16"><rect x="3.5" y="3" width="3" height="10" rx="1" fill="currentColor"/><rect x="9.5" y="3" width="3" height="10" rx="1" fill="currentColor"/></svg>';
   function reset(){document.querySelectorAll(".listen").forEach(function(b){b.setAttribute("aria-pressed","false");b.querySelector(".lc").innerHTML=PLAY;b.querySelector(".ldots").innerHTML=""});current=null}
   function chunks(t){var sents=t.replace(/\s+/g," ").split(/(?<=[.!?。])\s+/).filter(function(x){return x.trim()}),out=[],cur="";
@@ -2756,6 +2782,7 @@ h.forEach(function(e,i){e.classList.add("tz");e.style.setProperty("--tzd",(0.15+
 requestAnimationFrame(function(){requestAnimationFrame(function(){h.forEach(function(e){e.classList.add("tz-in")})})});
 /* stagger existing reveal pieces that sit side by side */
 var seen=new Set();document.querySelectorAll(".rv2").forEach(function(e){var p=e.parentElement;if(!p||seen.has(p))return;seen.add(p);var k=[].filter.call(p.children,function(c){return c.classList.contains("rv2")});if(k.length<2)return;k.forEach(function(c,i){if(!c.style.transitionDelay)c.style.transitionDelay=Math.min(i,5)*0.12+"s"})})})();</script>
+<script>(function(){var l=document.getElementById("law");if(!l)return;if(!("IntersectionObserver" in window)){l.classList.add("law-in");return}var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){l.classList.add("law-in");io.disconnect()}})},{rootMargin:"0px 0px -15% 0px"});io.observe(l.querySelector(".law-l"))})();</script>
 
 </body>
 </html>
