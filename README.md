@@ -26,7 +26,8 @@
 | v20 | [/versions/v20/](https://service-marketing-03.github.io/versions/v20/) | 음성으로 듣기 버튼 섹션마다 다시 표시, 새 캠퍼스 사진 6장, 프로모션 카드를 애플 교육 카드 비율(4:5, 사진 60%)로, 스토어 5대·대여·개인 타일을 실사 사진으로 |
 | v21 | [/versions/v21/](https://service-marketing-03.github.io/versions/v21/) | 스토어 타일 6장 모두 흰 카드+아래 사진, 주황 라벨 제거, 프로모션 1·2번째 카드 이전 사진으로, 핵심 기능 3번째 사진 교체 |
 | v22 | [/versions/v22/](https://service-marketing-03.github.io/versions/v22/) | 스토어(기관 할인) 카드 6장을 이전 모양(색 배경·기기 컷·×5·달력·앱 배지)으로 되돌리고 주황 라벨만 제거 |
-| v83 (현재) | [/versions/v83/](https://service-marketing-03.github.io/versions/v83/) | 제품 페이지 상담 버튼 옆에 프로모션 더 알아보기 버튼 |
+| v84 (현재) | [/versions/v84/](https://service-marketing-03.github.io/versions/v84/) | 제품 첫 화면 음성으로 듣기 버튼, 프로모션 더 알아보기 → 각인 서비스로 이동 |
+| v83 | [/versions/v83/](https://service-marketing-03.github.io/versions/v83/) | 제품 페이지 상담 버튼 옆에 프로모션 더 알아보기 버튼 |
 | v82 | [/versions/v82/](https://service-marketing-03.github.io/versions/v82/) | 정부 지원 카드·관련 법령을 애플 사양표 스타일로 |
 | v81 | [/versions/v81/](https://service-marketing-03.github.io/versions/v81/) | Relief pad mini 삭제(새 기획안에 없음) |
 | v80 | [/versions/v80/](https://service-marketing-03.github.io/versions/v80/) | 새 기획안 반영: 가격(정상가 650만·출시 할인 599만·기관 600만/대·렌탈), 경쟁제품 가격 비교, 정부 지원 80%, 관련 법령·참고자료, 자주 묻는 질문 |
